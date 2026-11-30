@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-27",
+  "updated": "2026-11-30",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-11-30",
+      "title": "iOS六进六出，活动承接分化",
+      "summary": "较11月27日前一有效快照，Google Play 2进2出，Lords Mobile上升10位、GIRLS' FRONTLINE 2再降15位；iOS 6进6出，RAID上升23位，Game of Thrones: Conquest回落31位。精确90天基准恢复，两端各有10款飙升，Google有1款、iOS有2款近90天新品。",
+      "markdown": "reports/2026-11-30.md",
+      "json": "data/market-brief-20261130.json"
+    },
     {
       "date": "2026-11-27",
       "title": "Limbus双端同步进入，iOS榜面高波动",
