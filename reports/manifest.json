@@ -1,7 +1,14 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-02",
+      "title": "iOS五进五出，榜尾轮换加剧",
+      "summary": "较12月1日前一有效快照，Google Play 1进1出，Game of Thrones: Conquest上升9位、Age of Empires Mobile下降11位；iOS 5进5出，Summoners War上升26位，Draft Showdown与The Battle Cats各下降15位。精确90天基准可用，Google有1款新品、14款飙升，iOS有2款新品、12款飙升。",
+      "markdown": "reports/2026-12-02.md",
+      "json": "data/market-brief-20261202.json"
+    },
     {
       "date": "2026-11-30",
       "title": "iOS六进六出，活动承接分化",

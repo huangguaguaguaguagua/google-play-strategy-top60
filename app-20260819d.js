@@ -1,7 +1,7 @@
 "use strict";
 
-const CACHE_VERSION = "20261130";
-const MARKET_BRIEF_PATH = "data/market-brief-20261130.json";
+const CACHE_VERSION = "20261202";
+const MARKET_BRIEF_PATH = "data/market-brief-20261202.json";
 const REPORTS_MANIFEST_PATH = "reports/manifest.json";
 const GLOBAL_REVENUE_PATH = "data/sensortower-global-strategy-revenue-latest.json";
 const STORE_CONFIGS = {
@@ -19,10 +19,10 @@ const STORE_CONFIGS = {
     footer: "Google Play US Strategy · TOP60 · Direct capture 2026-11-30",
     method: "直接请求Google Play美国区 GAME_STRATEGY 的 topgrossing 榜单接口，完整校验TOP60；本次直连抓取时间为2026-11-30 09:09:35（北京时间）。AppBrain仅作审计交叉检查：其11月29日页面与直连榜重合60款、同位29款、最大位差4位；不覆盖Google直连排名、日期或产品字段。",
     baselineCopy: "<strong>状态窗口：</strong>2026-09-01 → 2026-11-30。精确同口径基准可用：按Google美国区released日期有1款近90天新品，另有10款满足baselineRank-currentRank&gt;5的飙升条件。",
-    games: "data/games-20261130.json",
-    enrichment: "data/enrichment-20261130.json",
-    trends: "data/trends-20261130.json",
-    counterpartGames: "data/ios-games-20261130.json",
+    games: "data/games-20261202.json",
+    enrichment: "data/enrichment-20261202.json",
+    trends: "data/trends-20261202.json",
+    counterpartGames: "data/ios-games-20261202.json",
     counterpartRankLabel: "iOS",
     assetManifest: "assets/manifest.json",
     linkHeader: "Google Play 链接",
@@ -43,10 +43,10 @@ const STORE_CONFIGS = {
     footer: "Apple App Store US iPhone Strategy · TOP60 · Updated 2026-11-30",
     method: "Apple App Store 美国区 iPhone Games > Strategy 畅销榜，按Apple官方公开RSS同口径收录TOP60；RSS更新时间为2026-11-29 17:09:39（美国太平洋时间），换算北京时间为11月30日09:09:39。",
     baselineCopy: "<strong>状态窗口：</strong>2026-09-01 → 2026-11-30。精确同口径基准可用：按Apple Lookup releaseDate有2款近90天新品，另有10款满足baselineRank-currentRank&gt;5的飙升条件。",
-    games: "data/ios-games-20261130.json",
-    enrichment: "data/ios-enrichment-20261130.json",
-    trends: "data/ios-trends-20261130.json",
-    counterpartGames: "data/games-20261130.json",
+    games: "data/ios-games-20261202.json",
+    enrichment: "data/ios-enrichment-20261202.json",
+    trends: "data/ios-trends-20261202.json",
+    counterpartGames: "data/games-20261202.json",
     counterpartRankLabel: "Google",
     assetManifest: "assets/ios-manifest.json",
     linkHeader: "App Store 链接",

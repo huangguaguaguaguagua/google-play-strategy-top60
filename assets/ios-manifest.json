@@ -1,6 +1,6 @@
 {
   "store": "ios",
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "files": [
     "ios-assets-01.json",
     "ios-assets-02.json",
@@ -52,6 +52,9 @@
     "ios-icons-refresh-20261125.json",
     "ios-entry-assets-20261126.json",
     "ios-entry-assets-20261127.json",
-    "ios-entry-assets-20261130.json"
+    "ios-entry-assets-20261130.json",
+    "ios-assets-refresh-20261201.json",
+    "ios-entry-assets-20261201.json",
+    "ios-entry-assets-20261202.json"
   ]
 }
