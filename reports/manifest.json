@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-03",
+      "title": "卡牌产品集中回榜，iOS六进六出",
+      "summary": "较12月2日前一有效快照，Google Play 1进1出，State of Survival上升6位、Last Shelter: War Z下降6位；iOS 6进6出，Hearthstone、MARVEL SNAP与Pokémon Champions进入前30，Game of Thrones: Conquest下降9位。精确90天基准可用，Google有1款新品、12款飙升，iOS有2款新品、10款飙升。",
+      "markdown": "reports/2026-12-03.md",
+      "json": "data/market-brief-20261203.json"
+    },
     {
       "date": "2026-12-02",
       "title": "iOS五进五出，榜尾轮换加剧",
