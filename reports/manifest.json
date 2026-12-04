@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-04",
+      "title": "BrownDust2周年进入iOS前25，双端各四进四出",
+      "summary": "较12月3日前一有效快照，Google Play 4进4出，进入产品全部位于#57—#60，Game of Thrones: Conquest下降14位；iOS 4进4出，BrownDust2借3.5周年节点首次进入#22，Dragon Traveler上升24位。2026-09-05精确90天基准缺失，Google有1款、iOS有2款按本商店releaseDate识别的近90天新品，其余旧产品内部pending并按常规展示。",
+      "markdown": "reports/2026-12-04.md",
+      "json": "data/market-brief-20261204.json"
+    },
     {
       "date": "2026-12-03",
       "title": "卡牌产品集中回榜，iOS六进六出",
