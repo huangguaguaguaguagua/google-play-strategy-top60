@@ -1,0 +1,471 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "title": "Fire Emblem与The Tower拉动iOS，Google仅一进一出",
+  "summary": "较12月8日前一有效快照，Google Play 1进1出，Top Girl上升7位、MARVEL SNAP下降19位；iOS 3进3出，Fire Emblem Heroes上升24位至#30、The Tower回榜#28，The Battle Cats下降13位。两端均具备2026-09-10精确90天基准，Google为1款近90天新品、9款近三个月飙升，iOS为2款新品、12款飙升，无pending。",
+  "newsMethod": "编辑热度：按时效、厂商/IP体量、双榜关联度与品类影响综合排序；不是第三方阅读量或舆情指数。",
+  "iconBundle": "assets/market-icons-20261209-01.json",
+  "iconOverrideBundles": [
+    "assets/market-icons-20261209-02.json",
+    "assets/market-icons-20261209-03.json"
+  ],
+  "rankingSources": {
+    "googlePlay": "data/games-20261209.json",
+    "ios": "data/ios-games-20261209.json"
+  },
+  "previousRankingSources": {
+    "googlePlay": "data/games-20261208.json",
+    "ios": "data/ios-games-20261208.json"
+  },
+  "rankingDynamics": {
+    "googlePlay": {
+      "label": "Google Play · Android",
+      "sourceTime": "北京时间 2026-12-09T09:28:15+08:00 直连抓取",
+      "anchors": "榜单锚点：#1 Kingshot · #25 The Grand Mafia · #60 Sea War: Uboat Raid",
+      "products": [
+        {
+          "store": "googlePlay",
+          "productId": "com.bw.ud.googleplay",
+          "gameName": "Sea War: Uboat Raid",
+          "currentRank": 60,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #60",
+          "analysis": "Sea War回榜#60，直接触及截线；未发现可确认的当日重大节点，先按成熟海战SLG的榜尾轮换处理。",
+          "iconKey": "googlePlay:com.bw.ud.googleplay",
+          "assetRank": 55
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.innogames.foeandroid",
+          "gameName": "Forge of Empires: Build a City",
+          "currentRank": null,
+          "previousRank": 60,
+          "changeType": "exit",
+          "changeLabel": "从 #60 掉榜",
+          "analysis": "Forge of Empires从#60掉榜，冬季活动窗口内仅短暂回榜一个有效快照，暂未形成持续承接。",
+          "iconKey": "googlePlay:com.innogames.foeandroid",
+          "assetRank": 72
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.a3.topgirl.gplay",
+          "gameName": "Top Girl",
+          "currentRank": 36,
+          "previousRank": 43,
+          "changeType": "up",
+          "changeLabel": "上升 7 位至 #36",
+          "analysis": "Top Girl上升7位至#36，进入中后段；缺少可核验的单一运营节点，仍属待验证信号。",
+          "iconKey": "googlePlay:com.a3.topgirl.gplay",
+          "assetRank": 23
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.nvsgames.snap",
+          "gameName": "MARVEL SNAP: Hero Strategy CCG",
+          "currentRank": 58,
+          "previousRank": 39,
+          "changeType": "down",
+          "changeLabel": "下降 19 位至 #58",
+          "analysis": "MARVEL SNAP下降19位至#58；Doomsday赛季12月8日有新卡与商店内容，但今日位移方向相反，不能写成活动拉升。",
+          "iconKey": "googlePlay:com.nvsgames.snap",
+          "assetRank": 51
+        }
+      ]
+    },
+    "ios": {
+      "label": "App Store · iPhone/iOS",
+      "sourceTime": "Apple RSS 北京时间 2026-12-09 08:28:18（源更新：2026-12-08T17:28:18-07:00）",
+      "anchors": "榜单锚点：#1 Kingshot · #25 Rise of Kingdoms · #60 Rise of Castles: Fire and War",
+      "products": [
+        {
+          "store": "ios",
+          "productId": "1575590830",
+          "gameName": "The Tower - Idle Tower Defense",
+          "currentRank": 28,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #28",
+          "analysis": "The Tower回榜#28，12月7日v30加入The Dome终极武器等内容；进入前30与版本同窗，但仍不能据单日榜位确认因果。",
+          "iconKey": "ios:1575590830",
+          "assetRank": 52
+        },
+        {
+          "store": "ios",
+          "productId": "6450953550",
+          "gameName": "Top Heroes: Kingdom Saga",
+          "currentRank": 58,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #58",
+          "analysis": "Top Heroes回榜#58，仍处后3名高风险区；没有找到可确认的当日重大节点，先按榜尾轮换观察。",
+          "iconKey": "ios:6450953550",
+          "assetRank": 51
+        },
+        {
+          "store": "ios",
+          "productId": "6760406772",
+          "gameName": "Last Shelter: War Z",
+          "currentRank": 59,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #59",
+          "analysis": "Last Shelter: War Z回榜#59，12月初版本以集结与问题修复为主；榜尾位置暂不足以说明长期改善。",
+          "iconKey": "ios:6760406772",
+          "assetRank": 93
+        },
+        {
+          "store": "ios",
+          "productId": "1071976327",
+          "gameName": "Lords Mobile: Kingdom Wars",
+          "currentRank": null,
+          "previousRank": 56,
+          "changeType": "exit",
+          "changeLabel": "从 #56 掉榜",
+          "analysis": "Lords Mobile从#56掉榜，前一快照已处后5名；Dune内容窗口没有阻止本次榜尾退出。",
+          "iconKey": "ios:1071976327",
+          "assetRank": 50
+        },
+        {
+          "store": "ios",
+          "productId": "6805006706",
+          "gameName": "Age of Spirits",
+          "currentRank": null,
+          "previousRank": 58,
+          "changeType": "exit",
+          "changeLabel": "从 #58 掉榜",
+          "analysis": "Age of Spirits从#58掉榜，1.1.1版本发布后仅回榜一个有效快照，仍处首发验证与高波动阶段。",
+          "iconKey": "ios:6805006706",
+          "assetRank": 103
+        },
+        {
+          "store": "ios",
+          "productId": "6743368869",
+          "gameName": "Draft Showdown",
+          "currentRank": null,
+          "previousRank": 60,
+          "changeType": "exit",
+          "changeLabel": "从 #60 掉榜",
+          "analysis": "Draft Showdown从#60掉榜，前一快照压线留榜，本次属于榜尾风险兑现。",
+          "iconKey": "ios:6743368869",
+          "assetRank": 60
+        },
+        {
+          "store": "ios",
+          "productId": "1181774280",
+          "gameName": "Fire Emblem Heroes",
+          "currentRank": 30,
+          "previousRank": 54,
+          "changeType": "up",
+          "changeLabel": "上升 24 位至 #30",
+          "analysis": "Fire Emblem Heroes上升24位至#30；Book XI于12月8日开启并配套召唤活动，是明确时间同窗，但持续性仍待后续验证。",
+          "iconKey": "ios:1181774280",
+          "assetRank": 47
+        },
+        {
+          "store": "ios",
+          "productId": "1487451427",
+          "gameName": "Infinity Kingdom",
+          "currentRank": 34,
+          "previousRank": 45,
+          "changeType": "up",
+          "changeLabel": "上升 11 位至 #34",
+          "analysis": "Infinity Kingdom上升11位至#34；3.0.2更新预告于12月8日发布、计划12月11日上线，当前更适合作为预热信号。",
+          "iconKey": "ios:1487451427",
+          "assetRank": 20
+        },
+        {
+          "store": "ios",
+          "productId": "850057092",
+          "gameName": "The Battle Cats",
+          "currentRank": 51,
+          "previousRank": 38,
+          "changeType": "down",
+          "changeLabel": "下降 13 位至 #51",
+          "analysis": "The Battle Cats下降13位至#51，PAC-MAN联动仍在进行；当日回落表明活动窗口内承接并非单向上升。",
+          "iconKey": "ios:850057092",
+          "assetRank": 46
+        },
+        {
+          "store": "ios",
+          "productId": "6741568655",
+          "gameName": "Mobile Legends: Bang Bang.US",
+          "currentRank": 38,
+          "previousRank": 28,
+          "changeType": "down",
+          "changeLabel": "下降 10 位至 #38",
+          "analysis": "Mobile Legends美区版本下降10位至#38，仍在中段；未发现可确认的单一重大转折。",
+          "iconKey": "ios:6741568655",
+          "assetRank": 32
+        }
+      ]
+    }
+  },
+  "marketNews": [
+    {
+      "category": "战棋RPG / 新篇章",
+      "date": "2026-12-08",
+      "title": "Fire Emblem Heroes开启Book XI与配套召唤活动",
+      "summary": "Nintendo官方说明Book XI于12月8日太平洋时间开放，并同步推出Chosen Veronica、Attuned与Rearmed Heroes召唤活动。",
+      "impact": "产品iOS上升24位至#30，与新篇章首日同窗；先按内容峰值信号观察，不能据单日断言长期回升。",
+      "source": "Nintendo官方",
+      "url": "https://fire-emblem-heroes.com/en/topics/index.html?id=detail-20261207",
+      "rank": 1
+    },
+    {
+      "category": "放置塔防 / 大版本",
+      "date": "2026-12-07",
+      "title": "The Tower发布v30大型更新",
+      "summary": "开发者公告列出The Dome防御型终极武器及年度末大版本内容。",
+      "impact": "产品iOS回榜#28，是今日进入产品中位置最高的一款；版本同窗增强关联，但仍需连续快照确认。",
+      "source": "The Tower开发者公告",
+      "url": "https://www.reddit.com/r/TheTowerGame/comments/1yf5m44/v30_patch_notes_december_7_2026/",
+      "rank": 2
+    },
+    {
+      "category": "4X / 版本预热",
+      "date": "2026-12-08",
+      "title": "Infinity Kingdom预告3.0.2与联盟对抗内容",
+      "summary": "官方论坛预告12月11日更新，包含Warfront Breakthrough、队伍预设与活动调整。",
+      "impact": "产品iOS上升11位至#34发生在版本上线前，更适合记录为预热期信号，暂不作收入归因。",
+      "source": "Infinity Kingdom官方论坛",
+      "url": "https://forum.gtarcade.com/topic/264600",
+      "rank": 3
+    },
+    {
+      "category": "卡牌策略 / 新赛季",
+      "date": "2026-12-08",
+      "title": "MARVEL SNAP推进Doomsday赛季12月内容",
+      "summary": "官方赛季页列出12月8日新卡、System Studios专辑与限时活动。",
+      "impact": "产品Google反而下降19位至#58、iOS下降6位至#49，显示内容上线与当日榜位没有形成同向拉升。",
+      "source": "MARVEL SNAP官方",
+      "url": "https://marvelsnap.com/new-season-doomsday-unleashed/",
+      "rank": 4
+    },
+    {
+      "category": "即时策略 / 新赛季",
+      "date": "2026-12-01",
+      "title": "Clash Royale继续Fight the Holiday Spirit赛季",
+      "summary": "Supercell官方列出Barbarian King、Archer Queen Evolution、活动与每日谜题。",
+      "impact": "产品昨日双端上升后，今日Google与iOS均仍处前20；需要继续观察是否守住赛季抬升区间。",
+      "source": "Supercell官方",
+      "url": "https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit/",
+      "rank": 5
+    },
+    {
+      "category": "战术RPG / 活动结束",
+      "date": "2026-12-09",
+      "title": "GIRLS' FRONTLINE 2的ILIAD限时活动进入结束日",
+      "summary": "官方活动页将ILIAD结束时间标为12月9日。",
+      "impact": "产品Google仍在后十名附近；下一有效快照可检验活动结束后的留榜承接。",
+      "source": "GIRLS' FRONTLINE 2官方",
+      "url": "https://store.steampowered.com/news/app/3347400/view/716795632988194385",
+      "rank": 6
+    },
+    {
+      "category": "4X新品 / 版本观察",
+      "date": "2026-12-08",
+      "title": "Age of Spirits发布1.1.1后再次掉榜",
+      "summary": "Apple版本记录显示1.1.1加入Shaman俘获、装备槽、集结槽与成长调整。",
+      "impact": "产品昨日回榜#58、今日即退出，当前更符合首发验证期榜尾波动，不能写成版本推动增长。",
+      "source": "Apple App Store",
+      "url": "https://apps.apple.com/us/app/id6805006706",
+      "rank": 7
+    },
+    {
+      "category": "城建 / 冬季活动",
+      "date": "2026-12-01",
+      "title": "Forge of Empires冬季活动窗口内掉榜",
+      "summary": "InnoGames官方说明冬季活动持续至1月1日，包含木铃、房屋棋盘与新建筑奖励。",
+      "impact": "产品昨日压线回榜#60后今日退出，活动存在但尚未形成稳定TOP60承接。",
+      "source": "InnoGames官方",
+      "url": "https://support.innogames.com/kb/ForgeOfEmpires/en_DK/7026/Winter-Event-2026-Mechanics",
+      "rank": 8
+    },
+    {
+      "category": "IP联动 / 长线运营",
+      "date": "2026-12-01",
+      "title": "The Battle Cats的PAC-MAN联动临近结束",
+      "summary": "Google Play活动资料显示PAC-MAN联动持续至12月11日。",
+      "impact": "产品iOS下降13位至#51，活动结束后1—2个快照可验证是否继续回落。",
+      "source": "Google Play",
+      "url": "https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen",
+      "rank": 9
+    },
+    {
+      "category": "全球收入 / 官方月榜",
+      "date": "2026-12-01",
+      "title": "Sensor Tower最新官方收入榜仍为2026年11月",
+      "summary": "本次工作日仅检查官方博客一次，未发现更新月份；策略子集仍为Last War全球#7、Whiteout #8。",
+      "impact": "继续保留11月真实统计期，不因日榜变化或媒体转述改写月榜。",
+      "source": "Sensor Tower官方",
+      "url": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+      "rank": 10
+    }
+  ],
+  "closing": [
+    {
+      "type": "判断",
+      "title": "Google稳定、iOS波动重新扩大",
+      "detail": "Google仅1进1出且只有两款位移超过5位；iOS 3进3出并出现Fire Emblem +24、Battle Cats −13等多组大幅变化，今日波动主要集中在iPhone端。"
+    },
+    {
+      "type": "判断",
+      "title": "内容节点与榜位方向出现明显分化",
+      "detail": "Fire Emblem在Book XI开启时升至#30，The Tower在v30窗口回榜#28；但MARVEL SNAP在新赛季内容上线时双端下行，说明单一版本同窗不能自动解释收入排名。"
+    },
+    {
+      "type": "判断",
+      "title": "双端头部仍由Kingshot领跑",
+      "detail": "Kingshot连续第二个有效快照同时位列Google与iOS #1；Whiteout Survival仍为双端#2。头部稳定仅描述当日排序，不外推市场份额。"
+    },
+    {
+      "type": "关注",
+      "title": "未来2个有效快照：验证Fire Emblem与The Tower内容峰值",
+      "detail": "若两款继续守住前40，内容承接信号增强；若快速回吐，则更接近新篇章/大版本首日脉冲。"
+    },
+    {
+      "type": "关注",
+      "title": "12月10日至12日：观察GFL2与Battle Cats活动尾段",
+      "detail": "ILIAD于12月9日结束、PAC-MAN联动至12月11日；活动结束后的1—2个快照用于区分短峰与稳定留榜。"
+    },
+    {
+      "type": "关注",
+      "title": "下一有效快照：检查iOS两款榜尾回榜产品",
+      "detail": "Top Heroes #58、Last Shelter: War Z #59都处高掉榜风险区；逐款确认留榜，避免把截线轮换误写成长线复苏。"
+    }
+  ],
+  "globalStrategyRevenue": {
+    "schemaVersion": 2,
+    "reportId": "sensortower-worldwide-mobile-games-revenue-strategy-subset-2026-11",
+    "title": "Sensor Tower 全球收入榜 · 策略产品",
+    "period": "2026-11",
+    "periodLabel": "2026年11月",
+    "previousPeriod": "2026-10",
+    "publicationLabel": "2026年12月",
+    "estimateAsOf": "2026-12-01",
+    "checkedAt": "2026-12-02",
+    "source": "Sensor Tower",
+    "sourceUrl": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+    "previousPeriodSourceUrl": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-october-2026",
+    "yearOverYearSourceUrl": null,
+    "sourceEvidence": "Sensor Tower官方2026年11月完整全球手游收入TOP10图表及2026年10月官方榜图",
+    "sourceTop10Archive": "data/sensortower-global-revenue-top10-202611.json",
+    "iconBundle": "assets/sensortower-strategy-icons-202611.json",
+    "downloadPath": "data/sensortower-global-strategy-revenue-202611.json",
+    "updatePolicy": "每个工作日仅检查Sensor Tower是否发布新一期官方全球收入月榜；发布后筛选其中核心策略产品并更新一次，未发布时不改月份或数值。",
+    "strategyDefinition": "核心循环属于SLG、4X、城建生存、塔防或战术经营；不因商店多标签而纳入MOBA、体育、消除、派对、射击或RPG产品",
+    "sourceTop10Size": 10,
+    "strategyMatches": 2,
+    "scope": {
+      "region": "全球",
+      "stores": "Apple App Store + Google Play",
+      "metric": "Sensor Tower估算的移动游戏消费者支出排名",
+      "displayPopulation": "Sensor Tower全球手游收入TOP10中的核心策略产品",
+      "strategyDefinition": "核心循环属于SLG、4X、城建生存、塔防或战术经营；不因商店多标签而纳入MOBA、体育、消除、派对、射击或RPG产品",
+      "sourceTop10Size": 10,
+      "strategyMatches": 2,
+      "isCompleteStrategyCategoryRanking": false,
+      "exclusions": "不含第三方Android商店",
+      "individualRevenueAmountsPublished": false,
+      "individualYoYPercentPublished": false
+    },
+    "marketSummary": {
+      "globalConsumerSpendingUsd": 6260000000,
+      "monthOverMonthPercent": 1.7,
+      "previousYearSameMonthConsumerSpendingUsd": null,
+      "yearOverYearPercentApprox": null,
+      "yearOverYearCalculationNote": "未取得同口径的Sensor Tower 2025年11月官方四舍五入市场总额，因此不计算全市场同比约值。",
+      "marketShares": [
+        {
+          "market": "美国",
+          "percent": 28.8
+        },
+        {
+          "market": "中国",
+          "qualifier": "仅iOS",
+          "percent": 14.7
+        },
+        {
+          "market": "日本",
+          "percent": 12.5
+        }
+      ]
+    },
+    "rankings": [
+      {
+        "rank": 7,
+        "gameName": "Last War: Survival",
+        "publisher": "FirstFun / FUNFLY PTE. LTD.",
+        "strategyGenre": "丧尸生存SLG / 4X",
+        "iconKey": "last-war-survival",
+        "previousPeriodRank": null,
+        "rankChange": null,
+        "movement": "new",
+        "movementLabel": "重返全球TOP10",
+        "yoyRevenuePercent": null,
+        "yoyRevenueLabel": "单品同比未公开"
+      },
+      {
+        "rank": 8,
+        "gameName": "Whiteout Survival",
+        "publisher": "Century Games",
+        "strategyGenre": "4X生存策略",
+        "iconKey": "whiteout-survival",
+        "previousPeriodRank": 5,
+        "rankChange": -3,
+        "movement": "down",
+        "movementLabel": "较上月下降3位",
+        "yoyRevenuePercent": null,
+        "yoyRevenueLabel": "单品同比未公开"
+      }
+    ],
+    "officialHighlights": [
+      "Last War: Survival重返11月全球手游收入总榜第7；这是全球总榜名次状态，不代表收入环比或同比。",
+      "Whiteout Survival位列全球总榜第8，较10月第5下降3位；Kingshot从10月第9退出全球TOP10。",
+      "本期全球收入TOP10仅有2款符合核心策略口径，不能据此把它们重新编号为完整全球策略品类前两名。"
+    ],
+    "methodologyNote": "页面只展示Sensor Tower官方全球收入TOP10中的核心策略产品，并保留其全球总榜名次。逐款箭头比较的是2026年10月至11月的榜位变化，不是收入同比；官方公开材料未披露单品收入同比，因此均显示‘单品同比未公开’。"
+  },
+  "status": {
+    "googlePlay": {
+      "top60": 60,
+      "newRelease90d": 1,
+      "surge90d": 9,
+      "pending90d": 0,
+      "baselineAvailable": true,
+      "baselineDate": "2026-09-10"
+    },
+    "ios": {
+      "top60": 60,
+      "newRelease90d": 2,
+      "surge90d": 12,
+      "pending90d": 0,
+      "baselineAvailable": true,
+      "baselineDate": "2026-09-10"
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Play美国区策略畅销榜直连",
+      "url": "https://play.google.com/store/apps/category/GAME_STRATEGY?hl=en_US&gl=US",
+      "capturedAt": "2026-12-09T09:28:15+08:00"
+    },
+    {
+      "label": "Apple官方美国区iPhone策略畅销RSS",
+      "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=200/genre=7017/json",
+      "updated": "2026-12-08T17:28:18-07:00",
+      "sourceDateBeijing": "2026-12-09"
+    },
+    {
+      "label": "Sensor Tower全球收入榜中的策略产品",
+      "url": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+      "period": "2026-11",
+      "estimateAsOf": "2026-12-01"
+    }
+  ],
+  "downloads": {
+    "markdown": "reports/2026-12-09.md",
+    "json": "data/market-brief-20261209.json"
+  }
+}

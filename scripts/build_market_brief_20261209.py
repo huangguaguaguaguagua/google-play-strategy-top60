@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Build the 2026-12-09 market brief, archive report and local icon bundles."""
+
+from datetime import datetime
+import json
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parents[1]
+DATE, STAMP, PREV, BASELINE = "2026-12-09", "20261209", "20261208", "2026-09-10"
+
+
+def load(path):
+    return json.loads((ROOT / path).read_text(encoding="utf-8"))
+
+
+def save(path, value, compact=False):
+    (ROOT / path).write_text(json.dumps(value, ensure_ascii=False, indent=None if compact else 2,
+                                      separators=(",", ":") if compact else None) + "\n", encoding="utf-8")
+
+
+datasets = {
+    "googlePlay": {"now": load(f"data/games-{STAMP}.json"), "prior": load(f"data/games-{PREV}.json"), "id": "packageName", "label": "Google Play · Android"},
+    "ios": {"now": load(f"data/ios-games-{STAMP}.json"), "prior": load(f"data/ios-games-{PREV}.json"), "id": "appId", "label": "App Store · iPhone/iOS"},
+}
+
+
+def find(store, product_id, current=True):
+    key = datasets[store]["id"]
+    return next(row for row in datasets[store]["now" if current else "prior"] if str(row[key]) == str(product_id))
+
+
+def card(store, product_id, kind, analysis):
+    current = kind != "exit"
+    item = find(store, product_id, current)
+    prior = None if not current else next((row for row in datasets[store]["prior"] if str(row[datasets[store]["id"]]) == str(product_id)), None)
+    amount = str(item.get("dailyChange", "+0"))[1:]
+    labels = {"entry": f"进入/回榜 #{item['rank']}", "exit": f"从 #{item['rank']} 掉榜",
+              "up": f"上升 {amount} 位至 #{item['rank']}", "down": f"下降 {amount} 位至 #{item['rank']}"}
+    return {"store": store, "productId": str(product_id), "gameName": item["gameName"],
+            "currentRank": item["rank"] if current else None,
+            "previousRank": item["rank"] if not current else (prior["rank"] if prior else None),
+            "changeType": kind, "changeLabel": labels[kind], "analysis": analysis,
+            "iconKey": f"{store}:{product_id}", "assetRank": item["assetRank"]}
+
+
+google_products = [
+    card("googlePlay", "com.bw.ud.googleplay", "entry", "Sea War回榜#60，直接触及截线；未发现可确认的当日重大节点，先按成熟海战SLG的榜尾轮换处理。"),
+    card("googlePlay", "com.innogames.foeandroid", "exit", "Forge of Empires从#60掉榜，冬季活动窗口内仅短暂回榜一个有效快照，暂未形成持续承接。"),
+    card("googlePlay", "com.a3.topgirl.gplay", "up", "Top Girl上升7位至#36，进入中后段；缺少可核验的单一运营节点，仍属待验证信号。"),
+    card("googlePlay", "com.nvsgames.snap", "down", "MARVEL SNAP下降19位至#58；Doomsday赛季12月8日有新卡与商店内容，但今日位移方向相反，不能写成活动拉升。"),
+]
+
+ios_products = [
+    card("ios", "1575590830", "entry", "The Tower回榜#28，12月7日v30加入The Dome终极武器等内容；进入前30与版本同窗，但仍不能据单日榜位确认因果。"),
+    card("ios", "6450953550", "entry", "Top Heroes回榜#58，仍处后3名高风险区；没有找到可确认的当日重大节点，先按榜尾轮换观察。"),
+    card("ios", "6760406772", "entry", "Last Shelter: War Z回榜#59，12月初版本以集结与问题修复为主；榜尾位置暂不足以说明长期改善。"),
+    card("ios", "1071976327", "exit", "Lords Mobile从#56掉榜，前一快照已处后5名；Dune内容窗口没有阻止本次榜尾退出。"),
+    card("ios", "6805006706", "exit", "Age of Spirits从#58掉榜，1.1.1版本发布后仅回榜一个有效快照，仍处首发验证与高波动阶段。"),
+    card("ios", "6743368869", "exit", "Draft Showdown从#60掉榜，前一快照压线留榜，本次属于榜尾风险兑现。"),
+    card("ios", "1181774280", "up", "Fire Emblem Heroes上升24位至#30；Book XI于12月8日开启并配套召唤活动，是明确时间同窗，但持续性仍待后续验证。"),
+    card("ios", "1487451427", "up", "Infinity Kingdom上升11位至#34；3.0.2更新预告于12月8日发布、计划12月11日上线，当前更适合作为预热信号。"),
+    card("ios", "850057092", "down", "The Battle Cats下降13位至#51，PAC-MAN联动仍在进行；当日回落表明活动窗口内承接并非单向上升。"),
+    card("ios", "6741568655", "down", "Mobile Legends美区版本下降10位至#38，仍在中段；未发现可确认的单一重大转折。"),
+]
+
+
+def assets(store):
+    manifest = load("assets/manifest.json" if store == "googlePlay" else "assets/ios-manifest.json")
+    result = {}
+    for filename in manifest["files"]:
+        result.update(load("assets/" + filename))
+    return result
+
+
+asset_maps = {"googlePlay": assets("googlePlay"), "ios": assets("ios")}
+cards = google_products + ios_products
+for start in range(0, len(cards), 5):
+    bundle = {}
+    for item in cards[start:start + 5]:
+        value = asset_maps[item["store"]].get(f"{int(item['assetRank']):02d}_icon")
+        if not str(value).startswith("data:image/"):
+            raise RuntimeError(f"Missing local icon for {item['gameName']}")
+        bundle[item["iconKey"]] = value
+    save(f"assets/market-icons-{STAMP}-{start // 5 + 1:02d}.json", bundle, compact=True)
+
+
+news = [
+    {"category":"战棋RPG / 新篇章","date":"2026-12-08","title":"Fire Emblem Heroes开启Book XI与配套召唤活动","summary":"Nintendo官方说明Book XI于12月8日太平洋时间开放，并同步推出Chosen Veronica、Attuned与Rearmed Heroes召唤活动。","impact":"产品iOS上升24位至#30，与新篇章首日同窗；先按内容峰值信号观察，不能据单日断言长期回升。","source":"Nintendo官方","url":"https://fire-emblem-heroes.com/en/topics/index.html?id=detail-20261207"},
+    {"category":"放置塔防 / 大版本","date":"2026-12-07","title":"The Tower发布v30大型更新","summary":"开发者公告列出The Dome防御型终极武器及年度末大版本内容。","impact":"产品iOS回榜#28，是今日进入产品中位置最高的一款；版本同窗增强关联，但仍需连续快照确认。","source":"The Tower开发者公告","url":"https://www.reddit.com/r/TheTowerGame/comments/1yf5m44/v30_patch_notes_december_7_2026/"},
+    {"category":"4X / 版本预热","date":"2026-12-08","title":"Infinity Kingdom预告3.0.2与联盟对抗内容","summary":"官方论坛预告12月11日更新，包含Warfront Breakthrough、队伍预设与活动调整。","impact":"产品iOS上升11位至#34发生在版本上线前，更适合记录为预热期信号，暂不作收入归因。","source":"Infinity Kingdom官方论坛","url":"https://forum.gtarcade.com/topic/264600"},
+    {"category":"卡牌策略 / 新赛季","date":"2026-12-08","title":"MARVEL SNAP推进Doomsday赛季12月内容","summary":"官方赛季页列出12月8日新卡、System Studios专辑与限时活动。","impact":"产品Google反而下降19位至#58、iOS下降6位至#49，显示内容上线与当日榜位没有形成同向拉升。","source":"MARVEL SNAP官方","url":"https://marvelsnap.com/new-season-doomsday-unleashed/"},
+    {"category":"即时策略 / 新赛季","date":"2026-12-01","title":"Clash Royale继续Fight the Holiday Spirit赛季","summary":"Supercell官方列出Barbarian King、Archer Queen Evolution、活动与每日谜题。","impact":"产品昨日双端上升后，今日Google与iOS均仍处前20；需要继续观察是否守住赛季抬升区间。","source":"Supercell官方","url":"https://supercell.com/en/games/clashroyale/blog/release-notes/new-season-fight-the-holiday-spirit/"},
+    {"category":"战术RPG / 活动结束","date":"2026-12-09","title":"GIRLS' FRONTLINE 2的ILIAD限时活动进入结束日","summary":"官方活动页将ILIAD结束时间标为12月9日。","impact":"产品Google仍在后十名附近；下一有效快照可检验活动结束后的留榜承接。","source":"GIRLS' FRONTLINE 2官方","url":"https://store.steampowered.com/news/app/3347400/view/716795632988194385"},
+    {"category":"4X新品 / 版本观察","date":"2026-12-08","title":"Age of Spirits发布1.1.1后再次掉榜","summary":"Apple版本记录显示1.1.1加入Shaman俘获、装备槽、集结槽与成长调整。","impact":"产品昨日回榜#58、今日即退出，当前更符合首发验证期榜尾波动，不能写成版本推动增长。","source":"Apple App Store","url":"https://apps.apple.com/us/app/id6805006706"},
+    {"category":"城建 / 冬季活动","date":"2026-12-01","title":"Forge of Empires冬季活动窗口内掉榜","summary":"InnoGames官方说明冬季活动持续至1月1日，包含木铃、房屋棋盘与新建筑奖励。","impact":"产品昨日压线回榜#60后今日退出，活动存在但尚未形成稳定TOP60承接。","source":"InnoGames官方","url":"https://support.innogames.com/kb/ForgeOfEmpires/en_DK/7026/Winter-Event-2026-Mechanics"},
+    {"category":"IP联动 / 长线运营","date":"2026-12-01","title":"The Battle Cats的PAC-MAN联动临近结束","summary":"Google Play活动资料显示PAC-MAN联动持续至12月11日。","impact":"产品iOS下降13位至#51，活动结束后1—2个快照可验证是否继续回落。","source":"Google Play","url":"https://play.google.com/store/apps/details?id=jp.co.ponos.battlecatsen"},
+    {"category":"全球收入 / 官方月榜","date":"2026-12-01","title":"Sensor Tower最新官方收入榜仍为2026年11月","summary":"本次工作日仅检查官方博客一次，未发现更新月份；策略子集仍为Last War全球#7、Whiteout #8。","impact":"继续保留11月真实统计期，不因日榜变化或媒体转述改写月榜。","source":"Sensor Tower官方","url":"https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026"},
+]
+for index, item in enumerate(news, 1):
+    item["rank"] = index
+
+closing = [
+    {"type":"判断","title":"Google稳定、iOS波动重新扩大","detail":"Google仅1进1出且只有两款位移超过5位；iOS 3进3出并出现Fire Emblem +24、Battle Cats −13等多组大幅变化，今日波动主要集中在iPhone端。"},
+    {"type":"判断","title":"内容节点与榜位方向出现明显分化","detail":"Fire Emblem在Book XI开启时升至#30，The Tower在v30窗口回榜#28；但MARVEL SNAP在新赛季内容上线时双端下行，说明单一版本同窗不能自动解释收入排名。"},
+    {"type":"判断","title":"双端头部仍由Kingshot领跑","detail":"Kingshot连续第二个有效快照同时位列Google与iOS #1；Whiteout Survival仍为双端#2。头部稳定仅描述当日排序，不外推市场份额。"},
+    {"type":"关注","title":"未来2个有效快照：验证Fire Emblem与The Tower内容峰值","detail":"若两款继续守住前40，内容承接信号增强；若快速回吐，则更接近新篇章/大版本首日脉冲。"},
+    {"type":"关注","title":"12月10日至12日：观察GFL2与Battle Cats活动尾段","detail":"ILIAD于12月9日结束、PAC-MAN联动至12月11日；活动结束后的1—2个快照用于区分短峰与稳定留榜。"},
+    {"type":"关注","title":"下一有效快照：检查iOS两款榜尾回榜产品","detail":"Top Heroes #58、Last Shelter: War Z #59都处高掉榜风险区；逐款确认留榜，避免把截线轮换误写成长线复苏。"},
+]
+
+google_history = load(f"data/history/google-play/{DATE}.json")
+ios_history = load(f"data/history/ios/{DATE}.json")
+revenue = load("data/sensortower-global-strategy-revenue-latest.json")
+ios_source_date = datetime.fromisoformat(ios_history["sourceUpdated"].replace("Z", "+00:00")).astimezone(ZoneInfo("Asia/Shanghai"))
+
+
+def anchors(rows):
+    return " · ".join(f"#{rank} {rows[rank - 1]['gameName']}" for rank in (1, 25, 60))
+
+
+def count_status(store, status):
+    return sum(row["comparison90d"]["status"] == status for row in datasets[store]["now"])
+
+
+brief = {
+    "date": DATE, "timezone": "Asia/Shanghai", "title": "Fire Emblem与The Tower拉动iOS，Google仅一进一出",
+    "summary": "较12月8日前一有效快照，Google Play 1进1出，Top Girl上升7位、MARVEL SNAP下降19位；iOS 3进3出，Fire Emblem Heroes上升24位至#30、The Tower回榜#28，The Battle Cats下降13位。两端均具备2026-09-10精确90天基准，Google为1款近90天新品、9款近三个月飙升，iOS为2款新品、12款飙升，无pending。",
+    "newsMethod": "编辑热度：按时效、厂商/IP体量、双榜关联度与品类影响综合排序；不是第三方阅读量或舆情指数。",
+    "iconBundle": f"assets/market-icons-{STAMP}-01.json",
+    "iconOverrideBundles": [f"assets/market-icons-{STAMP}-{i:02d}.json" for i in range(2, (len(cards) + 4) // 5 + 1)],
+    "rankingSources": {"googlePlay": f"data/games-{STAMP}.json", "ios": f"data/ios-games-{STAMP}.json"},
+    "previousRankingSources": {"googlePlay": f"data/games-{PREV}.json", "ios": f"data/ios-games-{PREV}.json"},
+    "rankingDynamics": {
+        "googlePlay": {"label": datasets["googlePlay"]["label"], "sourceTime": f"北京时间 {google_history['sourceCapturedAt']} 直连抓取", "anchors": "榜单锚点：" + anchors(datasets["googlePlay"]["now"]), "products": google_products},
+        "ios": {"label": datasets["ios"]["label"], "sourceTime": f"Apple RSS 北京时间 {ios_source_date:%Y-%m-%d %H:%M:%S}（源更新：{ios_history['sourceUpdated']}）", "anchors": "榜单锚点：" + anchors(datasets["ios"]["now"]), "products": ios_products},
+    },
+    "marketNews": news, "closing": closing, "globalStrategyRevenue": revenue,
+    "status": {
+        "googlePlay": {"top60": 60, "newRelease90d": count_status("googlePlay", "new"), "surge90d": count_status("googlePlay", "surge"), "pending90d": count_status("googlePlay", "pending"), "baselineAvailable": True, "baselineDate": BASELINE},
+        "ios": {"top60": 60, "newRelease90d": count_status("ios", "new"), "surge90d": count_status("ios", "surge"), "pending90d": count_status("ios", "pending"), "baselineAvailable": True, "baselineDate": BASELINE},
+    },
+    "sources": [
+        {"label":"Google Play美国区策略畅销榜直连", "url":google_history["sourceUrl"], "capturedAt":google_history["sourceCapturedAt"]},
+        {"label":"Apple官方美国区iPhone策略畅销RSS", "url":ios_history["sourceUrl"], "updated":ios_history["sourceUpdated"], "sourceDateBeijing":ios_history["dataDate"]},
+        {"label":"Sensor Tower全球收入榜中的策略产品", "url":revenue["sourceUrl"], "period":revenue["period"], "estimateAsOf":revenue["estimateAsOf"]},
+    ],
+    "downloads": {"markdown": f"reports/{DATE}.md", "json": f"data/market-brief-{STAMP}.json"},
+}
+
+
+def markdown(value):
+    lines = [f"# {DATE} 美国区策略手游双端市场日报", "", f"**{value['title']}**", "", value["summary"], "", "## 数据源与口径", "",
+             f"- Google Play：`{google_history['sourceCapturedAt']}`（北京时间直连抓取）",
+             f"- Apple App Store：RSS `updated={ios_history['sourceUpdated']}`，对应北京时间榜单日期 `{ios_history['dataDate']}`",
+             f"- Google锚点：{value['rankingDynamics']['googlePlay']['anchors']}", f"- iOS锚点：{value['rankingDynamics']['ios']['anchors']}",
+             "- 对比基准：各自上一份最终有效快照为2026-12-08。",
+             f"- 近90天：两端均具备精确基准日{BASELINE}同口径完整TOP60；先按各商店releaseDate识别新品，再计算旧产品较基准的飙升。", "", "## 1. 双榜当日异动产品", ""]
+    for store in ("googlePlay", "ios"):
+        section = value["rankingDynamics"][store]
+        lines += [f"### {section['label']}", "", section["sourceTime"] + "。", ""]
+        for item in section["products"]:
+            lines += [f"#### {item['gameName']}｜{item['changeLabel']}", "", item["analysis"], ""]
+    lines += ["## 2. 策略手游市场热点", "", value["newsMethod"], ""]
+    for item in news:
+        lines += [f"### {item['rank']}. [{item['title']}]({item['url']})", "", f"- 类别：{item['category']}｜发布日期：{item['date']}｜来源：{item['source']}", f"- 事实摘要：{item['summary']}", f"- 市场含义：{item['impact']}", ""]
+    lines += ["## 3. 综合判断与后续关注", ""]
+    for item in closing:
+        lines += [f"### {item['type']}｜{item['title']}", "", item["detail"], ""]
+    lines += ["## 4. Sensor Tower 全球收入榜中的策略产品", "", f"- 数据期：{revenue['periodLabel']}｜{revenue['strategyMatches']}款核心策略产品", ""]
+    for item in revenue["rankings"]:
+        lines += [f"- 全球总榜 #{item['rank']}｜{item['gameName']}｜{item['publisher']}｜{item['movementLabel']}｜{item['yoyRevenueLabel']}"]
+    lines += ["", revenue["methodologyNote"], "", "## 下载与来源", "", f"- JSON：`{value['downloads']['json']}`", f"- Markdown：`{value['downloads']['markdown']}`", ""]
+    return "\n".join(lines)
+
+
+save(f"data/market-brief-{STAMP}.json", brief)
+(ROOT / f"reports/{DATE}.md").write_text(markdown(brief), encoding="utf-8")
+manifest = load("reports/manifest.json")
+entry = {"date": DATE, "title": brief["title"], "summary": brief["summary"], "markdown": brief["downloads"]["markdown"], "json": brief["downloads"]["json"]}
+manifest["updated"] = DATE
+manifest["reports"] = sorted([entry] + [item for item in manifest["reports"] if item["date"] != DATE], key=lambda item: item["date"], reverse=True)
+save("reports/manifest.json", manifest)
+print(f"Wrote {len(cards)} product cards, {len(news)} news items and {(len(cards) + 4) // 5} icon bundles")
