@@ -100,13 +100,13 @@ assert ios_history["dataDate"] == "2026-12-09"
 
 app = (ROOT / "app-20260819d.js").read_text(encoding="utf-8")
 index = (ROOT / "index.html").read_text(encoding="utf-8")
-assert 'CACHE_VERSION = "20261209"' in app and 'market-brief-20261209.json' in app
+assert 'CACHE_VERSION = "20261209b"' in app and 'market-brief-20261209.json' in app
 assert 'data/games-20261209.json' in app and 'data/ios-games-20261209.json' in app
 assert app.count('date: "2026-12-09"') == 2
 assert app.count('baselineDate: "2026-09-10"') == 2
 assert "2026-12-09 09:28:15" in app and "59款、同位17款、最大位差19位" in app
 assert "2026-12-08 17:28:18" in app and "按Apple Lookup releaseDate识别2款" in app
-assert 'styles-20260819d.css?v=20261209' in index and 'app-20260819d.js?v=20261209' in index
+assert 'styles-20260819d.css?v=20261209' in index and 'app-20260819d.js?v=20261209b' in index
 combined_trends = json.dumps(load("data/trends-20261209.json"), ensure_ascii=False) + json.dumps(load("data/ios-trends-20261209.json"), ensure_ascii=False)
 assert "类Thronefall移动塔防" in combined_trends
 assert "自由行军" in combined_trends
