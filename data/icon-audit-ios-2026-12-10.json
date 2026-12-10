@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-10",
+  "store": "ios",
+  "method": "Current official icon versus local data-URI asset: accept 256-bit difference-hash distance<=18 or normalized RGB RMSE<=12",
+  "rowCount": 60,
+  "matched": 60,
+  "review": 0,
+  "networkErrors": 0,
+  "missingLocal": 0,
+  "results": [
+    {
+      "rank": 1,
+      "gameName": "Kingshot",
+      "id": "6739554056",
+      "assetKey": "03_icon",
+      "status": "match",
+      "distance": 6,
+      "normalizedRmse": 11.402,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/64/dc/a564dcf6-cac2-946b-0032-fb9dc7ab9432/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 2,
+      "gameName": "Whiteout Survival",
+      "id": "6443575749",
+      "assetKey": "02_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 5.155,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e6/9e/98/e69e9840-fa2b-7b53-c7f9-75a75021de26/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 3,
+      "gameName": "Pokémon GO",
+      "id": "1094591345",
+      "assetKey": "01_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 6.974,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/58/63/ec586330-9b75-b8e2-95e1-d63fc35ca2b6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 4,
+      "gameName": "Total Battle: War Strategy",
+      "id": "1274132545",
+      "assetKey": "08_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 8.442,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1c/af/21/1caf2106-f282-1660-3488-1642d81e0d07/crowd_multipliers_v6-0-0-1x_U007emarketing-0-5-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 5,
+      "gameName": "Last War:Survival",
+      "id": "6448786147",
+      "assetKey": "04_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 8.517,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/81/09/60/810960e9-f585-918b-8ff7-33b73c93b705/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 6,
+      "gameName": "Last Z: Survival Shooter",
+      "id": "6503272652",
+      "assetKey": "05_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 6.834,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6d/9c/14/6d9c1423-9d45-e7d1-227d-bbb316b2df4e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 7,
+      "gameName": "Clash Royale",
+      "id": "1053012308",
+      "assetKey": "14_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 7.973,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e2/b1/4f/e2b14f55-785e-df86-e3c1-82ddb37e846c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 8,
+      "gameName": "Evony",
+      "id": "1098157959",
+      "assetKey": "09_icon",
+      "status": "match",
+      "distance": 4,
+      "normalizedRmse": 5.144,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/30/56/663056f1-68ff-0df6-b9a7-7575e563901a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 9,
+      "gameName": "Dark War:Survival",
+      "id": "6670441558",
+      "assetKey": "07_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 5.046,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/70/3d/a4/703da405-5489-630a-b8fb-496f21f78a02/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 10,
+      "gameName": "PUBG MOBILE",
+      "id": "1330123889",
+      "assetKey": "12_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 3.958,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0c/1a/dc/0c1adcc0-b63f-6bdb-3cba-d74161aad06a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 11,
+      "gameName": "Top Lords",
+      "id": "6767834940",
+      "assetKey": "72_icon",
+      "status": "match",
+      "distance": 5,
+      "normalizedRmse": 5.447,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/e3/72/27e37221-2624-092a-56a3-ae1f249e0661/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 12,
+      "gameName": "Lordrush",
+      "id": "6759788962",
+      "assetKey": "38_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 5.2,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c4/90/10/c4901060-073f-726b-4d52-c6848ebb94ba/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 13,
+      "gameName": "Clash of Clans",
+      "id": "529479190",
+      "assetKey": "06_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 6.04,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fe/5c/ab/fe5cabe9-9f69-edb7-80e2-ac4cac4c969c/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 14,
+      "gameName": "Z Route: Redemption",
+      "id": "6762268182",
+      "assetKey": "19_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 6.594,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4b/e2/55/4be255f7-e8c6-e14d-edf7-55f14217b180/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 15,
+      "gameName": "Top Force: Commander",
+      "id": "6761893238",
+      "assetKey": "56_icon",
+      "status": "match",
+      "distance": 8,
+      "normalizedRmse": 17.211,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/0c/b4/6a0cb429-5264-d575-dcbe-25d084b4e9e2/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 16,
+      "gameName": "Last Asylum: Plague",
+      "id": "6756989323",
+      "assetKey": "15_icon",
+      "status": "match",
+      "distance": 0,
+      "normalizedRmse": 5.047,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/dc/5c/bddc5c1b-b42a-96cd-c944-140c24b047ce/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 17,
+      "gameName": "Age of Origins:Tower Defense",
+      "id": "1376515087",
+      "assetKey": "13_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 3.552,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8c/8f/7a/8c8f7a34-bcec-e854-e952-111b996a1d1e/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 18,
+      "gameName": "Chess.com - Play and Learn",
+      "id": "329218549",
+      "assetKey": "18_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 3.232,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/75/e5/96/75e596b3-e8fd-ce9f-4fd9-47319b7cd63c/AppIcon-0-0-1x_U007epad-0-1-0-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 19,
+      "gameName": "Puzzles & Survival",
+      "id": "1517980891",
+      "assetKey": "17_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 6.472,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f0/82/a8/f082a885-c2ce-71d6-77e0-a579ad03ec7b/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 20,
+      "gameName": "Forge Master – Idle RPG",
+      "id": "6746636289",
+      "assetKey": "26_icon",
+      "status": "match",
+      "distance": 6,
+      "normalizedRmse": 1.345,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/0d/ed/1b0dede0-e011-acc2-88fa-933e21173928/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 21,
+      "gameName": "X-Clash: Survival Challenge",
+      "id": "6744812012",
+      "assetKey": "16_icon",
+      "status": "match",
+      "distance": 0,
+      "normalizedRmse": 7.057,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b5/9e/7b/b59e7b6a-7fd4-1e18-b765-6d564a2411d9/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 22,
+      "gameName": "Castle Busters",
+      "id": "6746328263",
+      "assetKey": "21_icon",
+      "status": "match",
+      "distance": 6,
+      "normalizedRmse": 6.338,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/37/93/66/37936667-f9a4-be88-fea9-9a112c1b7c7a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 23,
+      "gameName": "Magic: The Gathering Arena",
+      "id": "1496227521",
+      "assetKey": "11_icon",
+      "status": "match",
+      "distance": 4,
+      "normalizedRmse": 4.26,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/95/0c/59/950c5978-0b03-68d7-c051-dede45085204/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 24,
+      "gameName": "Police Chief",
+      "id": "6757350661",
+      "assetKey": "35_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 6.375,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/8b/cd/a7/8bcda76b-3f88-9862-f5ee-8a3c9e699e16/AppIcon-0-0-1x_U007emarketing-0-5-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 25,
+      "gameName": "Tiles Survive!",
+      "id": "6738109752",
+      "assetKey": "25_icon",
+      "status": "match",
+      "distance": 7,
+      "normalizedRmse": 7.824,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ac/84/e8/ac84e8c6-2737-5ecf-8594-39274e19d824/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 26,
+      "gameName": "Puzzles & Chaos: Frozen Castle",
+      "id": "6446389130",
+      "assetKey": "24_icon",
+      "status": "match",
+      "distance": 0,
+      "normalizedRmse": 5.767,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/6a/93/036a93bf-48dd-5625-745d-4590d5e384b7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 27,
+      "gameName": "Foundation: Galactic Frontier",
+      "id": "6737595599",
+      "assetKey": "30_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 6.988,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/56/4c/21/564c2168-3558-5a4e-bd60-434b5cba93b9/FPX_AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 28,
+      "gameName": "Mob Control",
+      "id": "1562817072",
+      "assetKey": "36_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 7.656,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/ed/de/dbedde00-1af5-7e0b-6ce3-36acb803bb93/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 29,
+      "gameName": "Game of Thrones: Dragonfire",
+      "id": "1642607669",
+      "assetKey": "10_icon",
+      "status": "match",
+      "distance": 5,
+      "normalizedRmse": 7.19,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3d/2b/05/3d2b05c1-7bdf-c27d-13da-af0fbfad12cc/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 30,
+      "gameName": "RAID: Shadow Legends",
+      "id": "1371565796",
+      "assetKey": "41_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 5.382,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ec/17/70/ec1770b8-531b-ab43-21c3-053feb19cc4d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 31,
+      "gameName": "Raid Rush: Tower Defense TD",
+      "id": "1662335371",
+      "assetKey": "29_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 12.004,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/86/05/29/860529ef-323e-96db-d5cf-e4b9982cafe7/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 32,
+      "gameName": "Rise of Kingdoms",
+      "id": "1354260888",
+      "assetKey": "22_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 5.851,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d6/d6/00/d6d600a7-86a5-65bb-7816-a83af02b324a/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 33,
+      "gameName": "Fire Emblem Heroes",
+      "id": "1181774280",
+      "assetKey": "47_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 5.816,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/be/01/d6be0135-b0f4-9304-7aa1-77d7b4eec2ea/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 34,
+      "gameName": "Infinity Kingdom",
+      "id": "1487451427",
+      "assetKey": "20_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 7.398,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/98/8d/d0/988dd076-655e-69b7-1527-977d010272b9/GameIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "rank": 35,
+      "gameName": "Dragon Traveler",
+      "id": "6751086804",
+      "assetKey": "63_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 7.136,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/76/bd/e6/76bde653-c7b8-b331-de01-18bc280e0481/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 36,
+      "gameName": "Summoners War",
+      "id": "852912420",
+      "assetKey": "48_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 5.496,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/66/6c/3e/666c3e23-7562-125f-c78a-0bd41c67dd64/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 37,
+      "gameName": "Yu-Gi-Oh! Master Duel",
+      "id": "1554247785",
+      "assetKey": "44_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 8.41,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7a/3b/45/7a3b450d-accc-a441-5fb1-8bf288766a63/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 38,
+      "gameName": "War and Order",
+      "id": "1071744151",
+      "assetKey": "31_icon",
+      "status": "match",
+      "distance": 0,
+      "normalizedRmse": 6.05,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/06/5b/de/065bdedd-41f9-e3d3-3818-70fa65cef692/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 39,
+      "gameName": "Sea War: Uboat Raid",
+      "id": "6447612873",
+      "assetKey": "28_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 5.568,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9d/e1/85/9de18517-4ca2-5477-af31-293ba3f18780/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 40,
+      "gameName": "The Tower - Idle Tower Defense",
+      "id": "1575590830",
+      "assetKey": "52_icon",
+      "status": "match",
+      "distance": 9,
+      "normalizedRmse": 3.332,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/70/d5/4d/70d54dd0-6288-e641-7f3d-e7247bdddf4f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 41,
+      "gameName": "Age of Empires Mobile",
+      "id": "6476261995",
+      "assetKey": "42_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 7.703,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/6a/cd/a56acd02-2019-022c-d01b-1318dcf5d695/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "rank": 42,
+      "gameName": "Star Wars™: Galaxy of Heroes",
+      "id": "921022358",
+      "assetKey": "23_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 5.79,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/c7/db/10c7dbcf-eaea-f965-c9c3-7d0894e72ab1/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 43,
+      "gameName": "Mobile Legends: Bang Bang.US",
+      "id": "6741568655",
+      "assetKey": "32_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 6.892,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/11/2c/17/112c17b5-3220-e5c5-85a5-437ee5a14b6c/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 44,
+      "gameName": "Transformers: Eternal War",
+      "id": "6772922295",
+      "assetKey": "109_icon",
+      "status": "match",
+      "distance": 5,
+      "normalizedRmse": 6.687,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/a8/cd/ffa8cdf9-749a-4a8f-6fda-09385713290f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 45,
+      "gameName": "Lands of Jail",
+      "id": "6738469826",
+      "assetKey": "27_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 6.404,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6c/99/7b/6c997b00-29cc-632b-fc7c-757ce3f0fdb8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 46,
+      "gameName": "Top War: Battle Game",
+      "id": "1479198816",
+      "assetKey": "39_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 8.771,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f2/c7/25/f2c725f5-150b-3b6c-5b6e-eb483cb36fa4/AppIcon-gl-1-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 47,
+      "gameName": "Warline: Sniper Squad",
+      "id": "6742809194",
+      "assetKey": "68_icon",
+      "status": "match",
+      "distance": 4,
+      "normalizedRmse": 4.769,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/2d/cb/7b2dcb14-b5a8-d373-c768-968a95da2b14/AppIcon-Global-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 48,
+      "gameName": "Supremacy: World War 3",
+      "id": "1510997559",
+      "assetKey": "49_icon",
+      "status": "match",
+      "distance": 4,
+      "normalizedRmse": 4.159,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d4/79/84/d47984ae-af79-3aae-0740-6187ff226a61/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 49,
+      "gameName": "MARVEL SNAP - Hero Card Game",
+      "id": "1592081003",
+      "assetKey": "43_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 6.701,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/aa/51/a7/aa51a7bb-64a1-9bdb-1a27-1f3630a14f29/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 50,
+      "gameName": "Warhammer 40,000: Tacticus ™",
+      "id": "1599937506",
+      "assetKey": "45_icon",
+      "status": "match",
+      "distance": 6,
+      "normalizedRmse": 6.381,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/97/d2/0b97d266-bdfd-76cc-9411-85796882a1f0/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 51,
+      "gameName": "Game of Thrones: Conquest ™",
+      "id": "1035712810",
+      "assetKey": "33_icon",
+      "status": "match",
+      "distance": 0,
+      "normalizedRmse": 4.295,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6a/cd/13/6acd133a-a163-6c1c-91c6-4473c94e19bb/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "rank": 52,
+      "gameName": "Overgeared Hero: Merge RPG",
+      "id": "6755585789",
+      "assetKey": "66_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 9.555,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/01/af/6b01af12-dd9c-391c-6848-72e21bc7a7c3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 53,
+      "gameName": "SimCity BuildIt",
+      "id": "913292932",
+      "assetKey": "61_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 6.335,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/ac/36/1cac36fd-f72e-7a66-674a-545e30c8b61d/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "rank": 54,
+      "gameName": "Bloons TD 6",
+      "id": "1118115766",
+      "assetKey": "100_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 6.499,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/ea/cd/7eeacded-6caf-0345-d90e-fc2dee50affe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 55,
+      "gameName": "Hearthstone",
+      "id": "625257520",
+      "assetKey": "77_icon",
+      "status": "match",
+      "distance": 2,
+      "normalizedRmse": 5.802,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4a/73/b6/4a73b6b4-59f1-0e36-a577-396a9cab3332/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "rank": 56,
+      "gameName": "Last Shelter: War Z",
+      "id": "6760406772",
+      "assetKey": "93_icon",
+      "status": "match",
+      "distance": 3,
+      "normalizedRmse": 3.91,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ac/9f/51/ac9f5136-b300-33c6-3356-cfd517f92670/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 57,
+      "gameName": "Lords Mobile: Kingdom Wars",
+      "id": "1071976327",
+      "assetKey": "50_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 6.349,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/90/67/6c/90676c4a-84f2-cdd9-91f8-c5818cdcd0d5/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "rank": 58,
+      "gameName": "The Battle Cats",
+      "id": "850057092",
+      "assetKey": "46_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 6.892,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/2b/d6/dc2bd69e-2bcf-841d-373c-e09c59fb26d2/AppIcon-en-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg"
+    },
+    {
+      "rank": 59,
+      "gameName": "Last Day on Earth: Survival",
+      "id": "1241932094",
+      "assetKey": "53_icon",
+      "status": "match",
+      "distance": 6,
+      "normalizedRmse": 3.022,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/37/d2/f4/37d2f493-26fd-162c-37e4-e26290ace4ae/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "rank": 60,
+      "gameName": "Draft Showdown",
+      "id": "6743368869",
+      "assetKey": "60_icon",
+      "status": "match",
+      "distance": 1,
+      "normalizedRmse": 5.392,
+      "officialUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/ef/1f/d9ef1f72-b7f3-7823-d077-6664418fa4ff/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    }
+  ]
+}

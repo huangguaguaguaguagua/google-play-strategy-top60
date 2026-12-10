@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-10",
+      "title": "Horde Rush首进Google，iOS四进四出",
+      "summary": "较12月9日前一有效快照，Google Play 1进1出，Horde Rush首次进入#58、MARVEL SNAP掉榜，共同产品无5位以上位移；iOS 4进4出，The Tower下降12位至#40，Puzzles & Chaos上升9位、Summoners War与Sea War各上升8位。两端均具备2026-09-11精确90天基准，Google为2款近90天新品、9款近三个月飙升，iOS为2款新品、11款飙升，无pending。",
+      "markdown": "reports/2026-12-10.md",
+      "json": "data/market-brief-20261210.json"
+    },
     {
       "date": "2026-12-09",
       "title": "Fire Emblem与The Tower拉动iOS，Google仅一进一出",
