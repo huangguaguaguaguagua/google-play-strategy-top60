@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-11",
+      "title": "2026-12-11 美国区策略手游双端市场日报",
+      "summary": "Google 2进2出，iOS 5进5出；精确90天基准日2026-09-12无快照，较老产品内部pending。Sensor Tower 11月策略子集纠正为Whiteout Survival全球#9。",
+      "markdown": "reports/2026-12-11.md",
+      "json": "data/market-brief-20261211.json"
+    },
     {
       "date": "2026-12-10",
       "title": "Horde Rush首进Google，iOS四进四出",

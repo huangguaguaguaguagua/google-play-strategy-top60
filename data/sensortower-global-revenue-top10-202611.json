@@ -6,7 +6,7 @@
   "periodLabel": "2026年11月",
   "publicationLabel": "2026年12月",
   "estimateAsOf": "2026-12-01",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-11",
   "source": "Sensor Tower",
   "sourceUrl": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
   "sourceEvidence": "Sensor Tower官方完整图表‘Worldwide Top 10 Mobile Games by Revenue (November 2026)’",
@@ -18,8 +18,8 @@
     "individualRevenueAmountsPublished": false
   },
   "marketSummary": {
-    "globalConsumerSpendingUsd": 6260000000,
-    "monthOverMonthPercent": 1.7,
+    "globalConsumerSpendingUsd": 6000000000,
+    "monthOverMonthPercent": -3.8,
     "previousYearSameMonthConsumerSpendingUsd": null,
     "yearOverYearPercentApprox": null,
     "yearOverYearCalculationNote": "未取得同口径的Sensor Tower 2025年11月官方四舍五入市场总额，因此不计算全市场同比约值。",
@@ -31,11 +31,11 @@
       {
         "market": "中国",
         "qualifier": "仅iOS",
-        "percent": 14.7
+        "percent": 14.3
       },
       {
         "market": "日本",
-        "percent": 12.5
+        "percent": 12.6
       }
     ]
   },
@@ -90,32 +90,32 @@
     },
     {
       "rank": 7,
-      "gameName": "Last War: Survival",
-      "publisher": "FirstFun / FUNFLY PTE. LTD.",
+      "gameName": "Pokémon GO",
+      "publisher": "Scopely",
       "previousPeriodRank": null,
       "movement": "new",
       "movementLabel": "上月未进全球TOP10"
     },
     {
       "rank": 8,
-      "gameName": "Whiteout Survival",
-      "publisher": "Century Games",
-      "previousPeriodRank": 5,
-      "movement": "down",
-      "movementLabel": "较上月下降3位"
-    },
-    {
-      "rank": 9,
-      "gameName": "Pokémon GO",
-      "publisher": "Niantic / Scopely",
+      "gameName": "Royal Kingdom",
+      "publisher": "Dream Games",
       "previousPeriodRank": null,
       "movement": "new",
       "movementLabel": "上月未进全球TOP10"
     },
     {
+      "rank": 9,
+      "gameName": "Whiteout Survival",
+      "publisher": "Century Games",
+      "previousPeriodRank": 5,
+      "movement": "down",
+      "movementLabel": "较上月下降4位"
+    },
+    {
       "rank": 10,
-      "gameName": "Royal Kingdom",
-      "publisher": "Dream Games",
+      "gameName": "Delta Force",
+      "publisher": "Tencent",
       "previousPeriodRank": null,
       "movement": "new",
       "movementLabel": "上月未进全球TOP10"
