@@ -1,0 +1,629 @@
+{
+  "date": "2026-12-14",
+  "timezone": "Asia/Shanghai",
+  "title": "2026-12-14 美国区策略手游双端市场日报",
+  "summary": "相较12月11日有效快照，Google 5进5出、iOS 6进6出；2026-09-15精确90天基准可用。Tacticus双端同步上升，GFL2与Limbus出现跨端分化。",
+  "rankingSources": {
+    "googlePlay": "data/games-20261214.json",
+    "ios": "data/ios-games-20261214.json"
+  },
+  "previousRankingSources": {
+    "googlePlay": "data/games-20261211.json",
+    "ios": "data/ios-games-20261211.json"
+  },
+  "iconBundle": "assets/market-icons-20261214-01.json",
+  "iconOverrideBundles": [
+    "assets/market-icons-20261214-02.json",
+    "assets/market-icons-20261214-03.json",
+    "assets/market-icons-20261214-04.json",
+    "assets/market-icons-20261214-05.json",
+    "assets/market-icons-20261214-06.json"
+  ],
+  "rankingDynamics": {
+    "googlePlay": {
+      "label": "Google Play · Android",
+      "sourceTime": "北京时间 2026-12-14T09:07:32+08:00 直连抓取",
+      "anchors": "榜单锚点：#1 Evony · #25 Foundation: Galactic Frontier · #60 Horde Rush",
+      "products": [
+        {
+          "store": "googlePlay",
+          "productId": "com.Sunborn.SnqxExilium.Glo",
+          "gameName": "GIRLS' FRONTLINE 2: EXILIUM",
+          "currentRank": 22,
+          "previousRank": 42,
+          "changeType": "up",
+          "changeLabel": "上升 20 位至 #22",
+          "analysis": "GIRLS’ FRONTLINE 2由Google #42升至#22，进入中段前列；二周年内容窗口与上升同窗，但这是跨周末累计位移，仍需下个有效快照验证。",
+          "iconKey": "googlePlay:com.Sunborn.SnqxExilium.Glo",
+          "assetRank": 69
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.snowprintstudios.tacticus",
+          "gameName": "Warhammer 40,000: Tacticus ™",
+          "currentRank": 33,
+          "previousRank": 46,
+          "changeType": "up",
+          "changeLabel": "上升 13 位至 #33",
+          "analysis": "Warhammer 40,000: Tacticus由Google #46升至#33；iOS同步由#58升至#26，双端同向但不能仅凭一次跨周末快照断言长期回升。",
+          "iconKey": "googlePlay:com.snowprintstudios.tacticus",
+          "assetRank": 21
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.mrtgd2us.google",
+          "gameName": "Duck Survival",
+          "currentRank": null,
+          "previousRank": 50,
+          "changeType": "exit",
+          "changeLabel": "从 #50 掉榜",
+          "analysis": "Duck Survival从 #50 掉榜；首发最强钩子是可爱鸭子与尸潮枪战的反差，再用白天搭建防线、夜间自动射击给出清楚循环。产品形成基本盘后，广告开始加入“低级武器被看不起—升级后反击”的社交叙事，以及随机技能、元素组合和Boss等构筑展示，扩大可测试题材。它仍处较早阶段，没有足够证据支持一次成熟期大改；目前的变化主要是从单一角色反差扩展为可持续的武器和Build素材。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.mrtgd2us.google",
+          "assetRank": 26
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.plarium.vikings",
+          "gameName": "Vikings: War of Clans PvP",
+          "currentRank": null,
+          "previousRank": 55,
+          "changeType": "exit",
+          "changeLabel": "从 #55 掉榜",
+          "analysis": "Vikings: War of Clans PvP从 #55 掉榜；首发时期以高质感维京电影预告和“成为Jarl”建立权力幻想，随后电视广告用生活情境扩大品牌知名度。十年长线阶段，素材更多直给英雄装备、氏族协作、入侵者和回流奖励，因为现有用户的社交关系比解释世界观更能维持收入。它当前位于榜单尾部，表现更符合稳定老产品，而不是有证据显示某次调整后突然重新增长。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.plarium.vikings",
+          "assetRank": 47
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.wb.goog.got.conquest",
+          "gameName": "Game of Thrones: Conquest ™",
+          "currentRank": 55,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #55",
+          "analysis": "Game of Thrones: Conquest ™进入/回榜 #55；上线节点本身紧贴剧集热度和下一季等待窗口，营销目标是让粉丝在无新剧可看时继续留在维斯特洛。剧集结束后，产品若只靠新观众自然进入会迅速衰减，因此运营转向月度故事弧、Battlegrounds、Discord社区和经典事件复刻；当前Lord of Light活动就是用熟悉宗教和角色记忆制造回流。它的成熟关键不是素材越来越泛，而是从“当季剧集同步”转成“可重复消费的IP档案馆”。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.wb.goog.got.conquest",
+          "assetRank": 53
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.riotgames.league.wildrift",
+          "gameName": "League of Legends: Wild Rift",
+          "currentRank": null,
+          "previousRank": 56,
+          "changeType": "exit",
+          "changeLabel": "从 #56 掉榜",
+          "analysis": "League of Legends: Wild Rift从 #56 掉榜；首发以正统《英雄联盟》移动化降低教育成本；成熟期传播转向新英雄、赛季、皮肤与团战高光。当前7.3b对多名英雄、装备、符文和野区作平衡调整，并开放Legends Showdown Volibear限定兑换内容。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.riotgames.league.wildrift",
+          "assetRank": 17
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.more.lastfortress.gp",
+          "gameName": "Last Fortress: Underground",
+          "currentRank": 57,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #57",
+          "analysis": "Last Fortress: Underground进入/回榜 #57；上线最突出的不是大地图，而是像蚂蚁巢穴一样的地下剖面：玩家分配厨师、工人和研究员，逐层恢复房间，这套视觉很快建立品牌。进入成熟期后，素材更强调过程和对比，从简陋木棚或一间破房开始，持续清理、向下挖、扩建并挡住丧尸，使“管理很多房间”变成更有满足感的连续建造。产品后段仍靠英雄、联盟和赛季付费，广告则持续复用堡垒成长这一独有资产。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.more.lastfortress.gp",
+          "assetRank": 59
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.QuestLab.DraftWar",
+          "gameName": "Draft Showdown",
+          "currentRank": 58,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #58",
+          "analysis": "Draft Showdown进入/回榜 #58；第四次补抽是重要的节奏设计，用来保留逆风翻盘；之后加入签名牌组，使胜负不只依赖当局随机，也为收集和升级提供付费承接。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.QuestLab.DraftWar",
+          "assetRank": 64
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.farlightgames.samo.gp",
+          "gameName": "Call of Dragons",
+          "currentRank": 59,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #59",
+          "analysis": "Call of Dragons进入/回榜 #59；全球首发最重要的产品钩子是联盟成员共同围猎并占领巨兽，解决了“只是奇幻版RoK”的认知问题。首赛季后，团队加入War Pets、新Behemoth和新地图，并持续压缩赛季间歇，让玩家更快进入下一轮竞争；这也是可确认的产品转折。对应素材从大军团自由行军，明显增加捕捉宠物、召唤巨兽和多人Boss技能，利用生物奇观获得比普通国战更高的观看性。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.farlightgames.samo.gp",
+          "assetRank": 43
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.lavalabs.autodrill",
+          "gameName": "Auto Drill: Galaxy",
+          "currentRank": null,
+          "previousRank": 59,
+          "changeType": "exit",
+          "changeLabel": "从 #59 掉榜",
+          "analysis": "Auto Drill: Galaxy从 #59 掉榜；10月2日商品页更新只说明错误修复和性能改善，没有公开大型活动、系统重构或商业化变化；本期Google持平于#42，从首发至今未发现可确认的重大转折。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.lavalabs.autodrill",
+          "assetRank": 83
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.lavalabs.horderush",
+          "gameName": "Horde Rush",
+          "currentRank": 60,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #60",
+          "analysis": "Horde Rush回到Google #60；Google本店released为2026-10-16，因此仍归类近三个月新上榜，但连续快照均在截线附近。",
+          "iconKey": "googlePlay:com.lavalabs.horderush",
+          "assetRank": 85
+        },
+        {
+          "store": "googlePlay",
+          "productId": "com.proximabeta.aoemobile",
+          "gameName": "Age of Empires Mobile",
+          "currentRank": null,
+          "previousRank": 60,
+          "changeType": "exit",
+          "changeLabel": "从 #60 掉榜",
+          "analysis": "Age of Empires Mobile从 #60 掉榜；预注册和首发素材强调经典文明、历史战役和大军团，核心任务是让PC玩家相信它保留《帝国时代》身份。上线后，产品实际重心逐渐被表述为快速资源、英雄、联盟和移动端专属成长，素材也更多展示农田、聚落和英雄技能，而非只复刻PC界面；这是从IP承诺到移动产品现实的调整。后续PC版与跨平台计划则是一次反向补强，尝试重新吸引偏重度的系列用户，但当前还不能断言已造成榜位反弹。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "googlePlay:com.proximabeta.aoemobile",
+          "assetRank": 50
+        }
+      ]
+    },
+    "ios": {
+      "label": "App Store · iPhone/iOS",
+      "sourceTime": "Apple RSS 北京时间 2026-12-14 09:07:37（源更新：2026-12-13T17:07:37-07:00）",
+      "anchors": "榜单锚点：#1 Whiteout Survival · #25 Magic: The Gathering Arena · #60 Aliens vs Zombies: Invasion",
+      "products": [
+        {
+          "store": "ios",
+          "productId": "329218549",
+          "gameName": "Chess.com - Play and Learn",
+          "currentRank": 9,
+          "previousRank": 18,
+          "changeType": "up",
+          "changeLabel": "上升 9 位至 #9",
+          "analysis": "Chess.com - Play and Learn上升 9 位至 #9；2020年前后线上娱乐需求与《后翼弃兵》扩大新用户；PogChamps和主播生态让快棋、谜题成为可消费内容；随后通过游戏复盘、教练式提示和连胜/等级反馈提高订阅转化。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:329218549",
+          "assetRank": 18
+        },
+        {
+          "store": "ios",
+          "productId": "6444112366",
+          "gameName": "Limbus Company",
+          "currentRank": null,
+          "previousRank": 21,
+          "changeType": "exit",
+          "changeLabel": "从 #21 掉榜",
+          "analysis": "Limbus Company从iOS #21掉榜，但Google由#58升至#50；双端方向相反，当前只记录为平台侧波动。",
+          "iconKey": "ios:6444112366",
+          "assetRank": 91
+        },
+        {
+          "store": "ios",
+          "productId": "1599937506",
+          "gameName": "Warhammer 40,000: Tacticus ™",
+          "currentRank": 26,
+          "previousRank": 58,
+          "changeType": "up",
+          "changeLabel": "上升 32 位至 #26",
+          "analysis": "Warhammer 40,000: Tacticus由iOS #58升至#26，同时Google升13位至#33；双端同步是较强待验证信号，仍需后续快照确认持续性。",
+          "iconKey": "ios:1599937506",
+          "assetRank": 45
+        },
+        {
+          "store": "ios",
+          "productId": "6502505286",
+          "gameName": "GIRLS' FRONTLINE 2: EXILIUM",
+          "currentRank": null,
+          "previousRank": 34,
+          "changeType": "exit",
+          "changeLabel": "从 #34 掉榜",
+          "analysis": "GIRLS’ FRONTLINE 2从iOS #34掉榜，而Google升20位至#22，出现明显跨端分化；不能用Google走势替代iOS判断。",
+          "iconKey": "ios:6502505286",
+          "assetRank": 81
+        },
+        {
+          "store": "ios",
+          "productId": "6741674823",
+          "gameName": "Watcher of Realms - US",
+          "currentRank": 37,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #37",
+          "analysis": "Watcher of Realms美国专属客户端进入iOS #37；产品并非新上架，本次按精确90天基准识别为飙升，先观察迁移后长线盘能否稳定承接。",
+          "iconKey": "ios:6741674823",
+          "assetRank": 64
+        },
+        {
+          "store": "ios",
+          "productId": "6743368869",
+          "gameName": "Draft Showdown",
+          "currentRank": 49,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #49",
+          "analysis": "Draft Showdown进入/回榜 #49；本次回榜#60，前一快照刚从#60退出；未发现可核验的当日重大节点，属于截线反复。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:6743368869",
+          "assetRank": 60
+        },
+        {
+          "store": "ios",
+          "productId": "1575590830",
+          "gameName": "The Tower - Idle Tower Defense",
+          "currentRank": 51,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #51",
+          "analysis": "The Tower - Idle Tower Defense进入/回榜 #51；12月7日v30加入The Dome、Perk Presets与双实例功能；产品回榜#28后的下一快照下降12位至#40，说明首日位置明显回吐，但仍不能据两日榜位确认长期承接。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:1575590830",
+          "assetRank": 52
+        },
+        {
+          "store": "ios",
+          "productId": "6760406772",
+          "gameName": "Last Shelter: War Z",
+          "currentRank": null,
+          "previousRank": 52,
+          "changeType": "exit",
+          "changeLabel": "从 #52 掉榜",
+          "analysis": "Last Shelter: War Z从 #52 掉榜；12月初26.1201.001版本以集结满员后立即出发及问题修复为主；本次回榜#59没有足够证据支持重大运营转折。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:6760406772",
+          "assetRank": 93
+        },
+        {
+          "store": "ios",
+          "productId": "1540557475",
+          "gameName": "Last Fortress: Underground",
+          "currentRank": null,
+          "previousRank": 53,
+          "changeType": "exit",
+          "changeLabel": "从 #53 掉榜",
+          "analysis": "Last Fortress: Underground从 #53 掉榜；可确认的长期结构变化是从地下堡垒内部经营扩展至外部荒野、英雄编队和联盟对抗。Apple 8月26日版本说明只写常规改进与修复，缺少证据把本次回榜归因于具体活动或版本。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:1540557475",
+          "assetRank": 88
+        },
+        {
+          "store": "ios",
+          "productId": "1181774280",
+          "gameName": "Fire Emblem Heroes",
+          "currentRank": 56,
+          "previousRank": 43,
+          "changeType": "down",
+          "changeLabel": "下降 13 位至 #56",
+          "analysis": "Fire Emblem Heroes由iOS #43降至#56，Book XI内容窗口后的榜位继续回落；单次跨周末变化仍不足以判断活动成败。",
+          "iconKey": "ios:1181774280",
+          "assetRank": 47
+        },
+        {
+          "store": "ios",
+          "productId": "1241932094",
+          "gameName": "Last Day on Earth: Survival",
+          "currentRank": 57,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #57",
+          "analysis": "Last Day on Earth: Survival进入/回榜 #57；地堡和稀有载具把‘活下来’转成中长期资源计划；赛季化运营提供反复回归理由；后来素材更常展示具体高价值地点与Boss，而非只卖泛化末日氛围。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:1241932094",
+          "assetRank": 53
+        },
+        {
+          "store": "ios",
+          "productId": "1342290011",
+          "gameName": "Last Shelter: Survival",
+          "currentRank": null,
+          "previousRank": 57,
+          "changeType": "exit",
+          "changeLabel": "从 #57 掉榜",
+          "analysis": "Last Shelter: Survival从 #57 掉榜；上线早期的卖点是写实废土、基地生产线、英雄和跨服联盟战争，属于典型长线丧尸4X。多年后获量素材明显轻量化：角色在左右路线做数字选择、车辆撞开尸群、炮塔逐级升级；产品也把防御塔正式前置到商品说明，以提供至少一部分真实承接。它的成熟转折并非某次赛季，而是从“展示宏观国战”转为“先让用户解决一小波尸潮”，再导入旧有付费系统。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:1342290011",
+          "assetRank": 80
+        },
+        {
+          "store": "ios",
+          "productId": "1274354704",
+          "gameName": "Guns of Glory: Lost Island",
+          "currentRank": 58,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #58",
+          "analysis": "Guns of Glory: Lost Island进入/回榜 #58；早期优势是把传统中世纪4X换成火枪、飞艇和蒸汽机械，素材多为大规模城堡战和奇观。进入长线后，Lost Island包装把用户注意力移到海岛、遗迹、巨兽和冒险角色，让八年老产品不只重复“升级城堡”；底层联盟战和付费成长没有改变。公开资料不足以证明某次海岛版本单独令榜位暴涨，因此这里把它记录为内容与素材的长期迁移，而非瞬时翻盘。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:1274354704",
+          "assetRank": 78
+        },
+        {
+          "store": "ios",
+          "productId": "1554247785",
+          "gameName": "Yu-Gi-Oh! Master Duel",
+          "currentRank": 59,
+          "previousRank": 48,
+          "changeType": "down",
+          "changeLabel": "下降 11 位至 #59",
+          "analysis": "Yu-Gi-Oh! Master Duel由iOS #48降至#59，已接近截线；未找到可确认的单一周末节点，按榜尾风险信号处理。",
+          "iconKey": "ios:1554247785",
+          "assetRank": 44
+        },
+        {
+          "store": "ios",
+          "productId": "6450953550",
+          "gameName": "Top Heroes: Kingdom Saga",
+          "currentRank": null,
+          "previousRank": 60,
+          "changeType": "exit",
+          "changeLabel": "从 #60 掉榜",
+          "analysis": "Top Heroes: Kingdom Saga从 #60 掉榜；未发现可确认的当日重大转折；本次回榜#58仍处后3名，不能把成熟期联动或常规运营笼统写成回榜原因。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:6450953550",
+          "assetRank": 51
+        },
+        {
+          "store": "ios",
+          "productId": "6740232087",
+          "gameName": "Aliens vs Zombies: Invasion",
+          "currentRank": 60,
+          "previousRank": null,
+          "changeType": "entry",
+          "changeLabel": "进入/回榜 #60",
+          "analysis": "Aliens vs Zombies: Invasion进入/回榜 #60；10月6日1.22b把装备改为配方制作、一键合成、槽位升级与最高Cosmic稀有度；官方版本说明把Boss Hunt排在10月19日、Halloween Night排在10月26日。Boss Hunt与本次回榜时间相邻，但没有证据证明它单独造成名次变化。 本次为跨周末累计异动，仅作待验证信号。",
+          "iconKey": "ios:6740232087",
+          "assetRank": 101
+        }
+      ]
+    }
+  },
+  "newsMethod": "编辑热度：按时效、厂商/IP体量、双榜关联度与品类影响综合排序；不是第三方阅读量或舆情指数。",
+  "marketNews": [
+    {
+      "category": "全球收入 / 官方月榜",
+      "date": "2026-12",
+      "title": "Sensor Tower最新官方月榜仍为2026年11月期",
+      "summary": "官方博客当前最新完整Worldwide Top 10仍为11月期，策略子集仅Whiteout Survival，全球总榜第9。",
+      "impact": "本次只完成工作日检查，不改月榜文件；避免把第三方12月中途榜或日榜混入官方月榜。",
+      "source": "Sensor Tower官方",
+      "url": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+      "rank": 1
+    },
+    {
+      "category": "公司战略 / 软启动终止",
+      "date": "2026-12-09",
+      "title": "Stillfront终止Supremacy: Warhammer 40,000全球发行计划",
+      "summary": "Stillfront在战略审查结论中确认，仍处软启动阶段的Supremacy: Warhammer 40,000不再推进全球上线。",
+      "impact": "说明强IP与策略品类标签并不能替代软启动期留存、付费和规模化发行验证。",
+      "source": "Stillfront官方",
+      "url": "https://www.stillfront.com/en/stillfront-divests-its-north-american-games-and-concludes-the-strategic-review/",
+      "rank": 2
+    },
+    {
+      "category": "并购 / 长线运营",
+      "date": "2026-12-09",
+      "title": "DECA Group收购Stillfront一组成熟游戏资产",
+      "summary": "Embracer披露DECA以3000万美元收购BitLife及一组成熟移动与在线游戏资产。",
+      "impact": "交易继续强化由专业团队接管成熟产品、依靠精细化运营延长生命周期的行业路径。",
+      "source": "Embracer Group官方",
+      "url": "https://www.embracer.com/releases/deca-group-acquires-bitlife-and-a-portfolio-of-established-games-from-stillfront/",
+      "rank": 3
+    },
+    {
+      "category": "战术策略 / 双端异动",
+      "date": "2026-12-14",
+      "title": "Warhammer 40,000: Tacticus双端同步上升",
+      "summary": "相较12月11日有效快照，产品Google升13位至#33、iOS升32位至#26。",
+      "impact": "双端同向强于单端波动，但跨周末累计异动仍只能列为待验证信号。",
+      "source": "当日双榜官方源",
+      "url": "https://tacticusgame.com/",
+      "rank": 4
+    },
+    {
+      "category": "战棋RPG / 二周年",
+      "date": "2026-12-08",
+      "title": "GIRLS’ FRONTLINE 2继续推进Iliad与二周年内容",
+      "summary": "官方内容预览继续推进Iliad后续章节与周年运营窗口。",
+      "impact": "本次Google大幅升至#22、iOS却掉榜，跨端分化需要分别观察承接。",
+      "source": "GIRLS’ FRONTLINE 2官方",
+      "url": "https://www.youtube.com/watch?v=ej6Ix9LzRR4",
+      "rank": 5
+    },
+    {
+      "category": "战棋RPG / 新篇章",
+      "date": "2026-12-08",
+      "title": "Fire Emblem Heroes开启Book XI",
+      "summary": "Nintendo官方开放Book XI并推出Chosen Veronica、Attuned与Rearmed Heroes召唤活动。",
+      "impact": "产品本次iOS降至#56，内容上线与榜位变化不能直接写成活动成败。",
+      "source": "Nintendo官方",
+      "url": "https://fire-emblem-heroes.com/en/topics/index.html?id=detail-20261207",
+      "rank": 6
+    },
+    {
+      "category": "4X / 版本更新",
+      "date": "2026-12-11",
+      "title": "Infinity Kingdom 3.0.2上线Warfront Breakthrough",
+      "summary": "官方论坛列出Warfront Breakthrough、队伍预设及活动调整。",
+      "impact": "产品Google处中后段，后续有效快照才能检验版本承接。",
+      "source": "Infinity Kingdom官方论坛",
+      "url": "https://forum.gtarcade.com/topic/264600",
+      "rank": 7
+    },
+    {
+      "category": "策略IP / 年度节点",
+      "date": "2026-12-07",
+      "title": "Age of Empires年度回顾确认Mobile PC Edition扩展",
+      "summary": "World’s Edge确认Age of Empires Mobile PC Edition年内扩展至Steam、Microsoft Store与Game Pass。",
+      "impact": "本次Google掉榜、iOS升至#41；平台扩展是长期节点，不能解释单次商店名次。",
+      "source": "Age of Empires官方",
+      "url": "https://www.ageofempires.com/news/age-of-empires-franchise-2026-update-a-look-back-and-a-look-forward",
+      "rank": 8
+    },
+    {
+      "category": "长线RPG / 开发计划",
+      "date": "2026-12-10",
+      "title": "Summoners War公布12月更新方向",
+      "summary": "官方公布迷你游戏广场、内容减负及后续世界竞技场规则调整。",
+      "impact": "产品仍在iOS中段，部分计划尚未实装，不写成确定榜位原因。",
+      "source": "Summoners War官方",
+      "url": "https://www.summonerswar.com/de/skyarena/news/list/7184?category=event",
+      "rank": 9
+    },
+    {
+      "category": "IP联动 / 头部运营",
+      "date": "2026-11-23",
+      "title": "MONOPOLY GO!公布Avengers: Doomsday联动",
+      "summary": "Scopely宣布多名Marvel高认知角色进入限时联动。",
+      "impact": "头部产品继续用强IP、限时收集与社交竞赛组合制造付费节点。",
+      "source": "Scopely官方",
+      "url": "https://www.scopely.com/en/news/scopely-partners-with-marvel-for-monopoly-go-and-avengers-doomsday-crossover",
+      "rank": 10
+    }
+  ],
+  "closing": [
+    {
+      "type": "判断",
+      "title": "周末累计波动显著放大",
+      "detail": "Google 5进5出、iOS 6进6出，且两端均出现10位以上跃迁；周一快照包含周末累积，不能等同于单日冲榜。"
+    },
+    {
+      "type": "判断",
+      "title": "Tacticus双端同步，GFL2与Limbus跨端分化",
+      "detail": "Tacticus两端共同上升；GFL2和Limbus则Google改善、iOS退出，说明同产品在两端的活动承接并不一致。"
+    },
+    {
+      "type": "判断",
+      "title": "榜尾新品与成熟产品继续轮换",
+      "detail": "Google的Horde Rush仍属近90天新品但回到#60；iOS新进入者多数位于#49以后，截线风险仍高。"
+    },
+    {
+      "type": "关注",
+      "title": "下个1—2个有效快照：验证Tacticus双端同步",
+      "detail": "若Google保持TOP35且iOS保持TOP30，才可认为周末上升获得连续承接；否则仍视为活动峰值。"
+    },
+    {
+      "type": "关注",
+      "title": "下个有效快照：复核GFL2与Limbus跨端分化",
+      "detail": "观察iOS是否回榜，以及Google改善是否继续；只有双端或连续快照共同支持时再提高趋势判断。"
+    },
+    {
+      "type": "关注",
+      "title": "未来两个有效快照：观察11款进入/回榜产品",
+      "detail": "重点检查Watcher of Realms能否守住iOS中段，以及Horde Rush、Call of Dragons、Aliens vs Zombies等榜尾产品是否再次退出。"
+    }
+  ],
+  "globalStrategyRevenue": {
+    "schemaVersion": 2,
+    "reportId": "sensortower-worldwide-mobile-games-revenue-strategy-subset-2026-11",
+    "title": "Sensor Tower 全球收入榜 · 策略产品",
+    "period": "2026-11",
+    "periodLabel": "2026年11月",
+    "previousPeriod": "2026-10",
+    "publicationLabel": "2026年12月",
+    "estimateAsOf": "2026-12-01",
+    "checkedAt": "2026-12-11",
+    "source": "Sensor Tower",
+    "sourceUrl": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+    "previousPeriodSourceUrl": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-october-2026",
+    "yearOverYearSourceUrl": null,
+    "sourceEvidence": "Sensor Tower官方2026年11月完整全球手游收入TOP10图表及2026年10月官方榜图",
+    "sourceTop10Archive": "data/sensortower-global-revenue-top10-202611.json",
+    "iconBundle": "assets/sensortower-strategy-icons-202611.json",
+    "downloadPath": "data/sensortower-global-strategy-revenue-202611.json",
+    "updatePolicy": "每个工作日仅检查Sensor Tower是否发布新一期官方全球收入月榜；发布后筛选其中核心策略产品并更新一次，未发布时不改月份或数值。",
+    "strategyDefinition": "核心循环属于SLG、4X、城建生存、塔防或战术经营；不因商店多标签而纳入MOBA、体育、消除、派对、射击或RPG产品",
+    "sourceTop10Size": 10,
+    "strategyMatches": 1,
+    "scope": {
+      "region": "全球",
+      "stores": "Apple App Store + Google Play",
+      "metric": "Sensor Tower估算的移动游戏消费者支出排名",
+      "displayPopulation": "Sensor Tower全球手游收入TOP10中的核心策略产品",
+      "strategyDefinition": "核心循环属于SLG、4X、城建生存、塔防或战术经营；不因商店多标签而纳入MOBA、体育、消除、派对、射击或RPG产品",
+      "sourceTop10Size": 10,
+      "strategyMatches": 1,
+      "isCompleteStrategyCategoryRanking": false,
+      "exclusions": "不含第三方Android商店",
+      "individualRevenueAmountsPublished": false,
+      "individualYoYPercentPublished": false
+    },
+    "marketSummary": {
+      "globalConsumerSpendingUsd": 6000000000,
+      "monthOverMonthPercent": -3.8,
+      "previousYearSameMonthConsumerSpendingUsd": null,
+      "yearOverYearPercentApprox": null,
+      "yearOverYearCalculationNote": "未取得同口径的Sensor Tower 2025年11月官方四舍五入市场总额，因此不计算全市场同比约值。",
+      "marketShares": [
+        {
+          "market": "美国",
+          "percent": 28.8
+        },
+        {
+          "market": "中国",
+          "qualifier": "仅iOS",
+          "percent": 14.3
+        },
+        {
+          "market": "日本",
+          "percent": 12.6
+        }
+      ]
+    },
+    "rankings": [
+      {
+        "rank": 9,
+        "gameName": "Whiteout Survival",
+        "publisher": "Century Games",
+        "strategyGenre": "4X生存策略",
+        "iconKey": "whiteout-survival",
+        "previousPeriodRank": 5,
+        "rankChange": -4,
+        "movement": "down",
+        "movementLabel": "较上月下降4位",
+        "yoyRevenuePercent": null,
+        "yoyRevenueLabel": "单品同比未公开"
+      }
+    ],
+    "officialHighlights": [
+      "Whiteout Survival位列全球总榜第9，较10月第5下降4位；这是全球总榜名次变化，不代表收入环比或同比。",
+      "Kingshot从10月第9退出全球TOP10；官方11月完整榜图未列Last War: Survival。",
+      "本期全球收入TOP10仅有1款符合核心策略口径，不能据此称为完整全球策略品类第1名。"
+    ],
+    "methodologyNote": "页面只展示Sensor Tower官方全球收入TOP10中的核心策略产品，并保留其全球总榜名次。逐款箭头比较的是2026年10月至11月的榜位变化，不是收入同比；官方公开材料未披露单品收入同比，因此显示‘单品同比未公开’。2026-12-11依据官方完整榜图纠正原始名次与策略子集。"
+  },
+  "status": {
+    "googlePlay": {
+      "top60": 60,
+      "newRelease90d": 2,
+      "surge90d": 8,
+      "pending90d": 0,
+      "baselineAvailable": true,
+      "baselineDate": "2026-09-15"
+    },
+    "ios": {
+      "top60": 60,
+      "newRelease90d": 2,
+      "surge90d": 9,
+      "pending90d": 0,
+      "baselineAvailable": true,
+      "baselineDate": "2026-09-15"
+    }
+  },
+  "sources": [
+    {
+      "label": "Google Play美国区策略畅销榜直连",
+      "url": "https://play.google.com/store/apps/category/GAME_STRATEGY?hl=en_US&gl=US",
+      "capturedAt": "2026-12-14T09:07:32+08:00"
+    },
+    {
+      "label": "Apple官方美国区iPhone策略畅销RSS",
+      "url": "https://itunes.apple.com/us/rss/topgrossingapplications/limit=200/genre=7017/json",
+      "updated": "2026-12-13T17:07:37-07:00",
+      "sourceDateBeijing": "2026-12-14"
+    },
+    {
+      "label": "Sensor Tower全球收入榜中的策略产品",
+      "url": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-november-2026",
+      "period": "2026-11",
+      "estimateAsOf": "2026-12-01"
+    }
+  ],
+  "downloads": {
+    "markdown": "reports/2026-12-14.md",
+    "json": "data/market-brief-20261214.json"
+  }
+}

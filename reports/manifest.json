@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-14",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-14",
+      "title": "2026-12-14 美国区策略手游双端市场日报",
+      "summary": "相较12月11日有效快照，Google 5进5出、iOS 6进6出；2026-09-15精确90天基准可用。Tacticus双端同步上升，GFL2与Limbus出现跨端分化。",
+      "markdown": "reports/2026-12-14.md",
+      "json": "data/market-brief-20261214.json"
+    },
     {
       "date": "2026-12-11",
       "title": "2026-12-11 美国区策略手游双端市场日报",
