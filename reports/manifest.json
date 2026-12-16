@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-16",
+      "title": "2026-12-16 美国区策略手游双端市场日报",
+      "summary": "相较12月15日有效快照，Google 1进1出、iOS 4进4出；2026-09-17精确90天基准可用。Kingshot升至iOS榜首，iOS榜尾回榜承接出现明显分化。",
+      "markdown": "reports/2026-12-16.md",
+      "json": "data/market-brief-20261216.json"
+    },
     {
       "date": "2026-12-15",
       "title": "2026-12-15 美国区策略手游双端市场日报",
