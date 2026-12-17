@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-17",
+      "title": "2026-12-17 美国区策略手游双端市场日报",
+      "summary": "相较12月16日有效快照，Google 1进1出、iOS 4进4出；2026-09-18精确90天基准可用。Kingshot实现双端榜首，Star Wars与GOT Conquest呈现相反活动窗口信号。",
+      "markdown": "reports/2026-12-17.md",
+      "json": "data/market-brief-20261217.json"
+    },
     {
       "date": "2026-12-16",
       "title": "2026-12-16 美国区策略手游双端市场日报",
