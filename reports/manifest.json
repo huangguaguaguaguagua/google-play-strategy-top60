@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-18",
+      "title": "2026-12-18 美国区策略手游双端市场日报",
+      "summary": "相较12月17日有效快照，Google 2进2出、iOS 5进5出；2026-09-19精确90天基准缺失，较老产品内部pending。活动窗口对Dragon Traveler、Arknights与Fire Emblem的榜位承接明显分化。",
+      "markdown": "reports/2026-12-18.md",
+      "json": "data/market-brief-20261218.json"
+    },
     {
       "date": "2026-12-17",
       "title": "2026-12-17 美国区策略手游双端市场日报",
