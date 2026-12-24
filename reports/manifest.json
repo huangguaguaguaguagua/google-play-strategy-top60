@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-24",
+      "title": "2026-12-24 美国区策略手游双端市场日报",
+      "summary": "相比12月23日，Google Play 1进1出、30款同位；iOS 5进5出、10款同位。万国觉醒双端上涨至#22/#21；Conquest在Google回升、iOS回落。精确90天基准为2026-09-25：Google新品1、飙升14；iOS新品1、飙升12。Google 的 Warpath 与 iOS 的 Tiles Survive! 按各店当前官方上架字段归为新品；同一商店早期快照已见相同ID，已记录冲突，不视为首次上线。",
+      "markdown": "reports/2026-12-24.md",
+      "json": "data/market-brief-20261224.json"
+    },
     {
       "date": "2026-12-23",
       "title": "2026-12-23 美国区策略手游双端市场日报",
