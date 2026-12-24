@@ -70,6 +70,9 @@ card_notes = {
 company_overrides = {
     "com.farlightgames.samo.gp": ("FARLIGHT / Farlight Games / Lilith Games","莉莉丝（Farlight Games 全球发行品牌）","已确认","Google Play列FARLIGHT；Farlight官方披露其为莉莉丝全球发行品牌，并将Call of Dragons列作2023年发行产品。","https://www.farlightgames.com/about/"),
     "6447612873": ("江锋 聂（Apple店铺）/ Tap4fun（疑似产品体系）","疑似成都尼毕鲁科技（Tap4fun）产品体系","疑似","Apple美国店铺显示江锋 聂；既有线索指向Tap4fun，但没有同等强度公开证据把当前苹果卖家与集团直接连结。","https://apps.apple.com/us/app/id6447612873"),
+    "1540557475": ("LIFE GAME PTE. LTD. / IM30","LIFE GAME PTE. LTD.（海外发行）/ 北京龙创悦动（IM30产品体系）","已确认","Apple Lookup核对Life Game发行端；IM30官网 Our Games 产品列表明确收录 Last Fortress Underground。","https://www.im30.net/index.html"),
+    "com.more.lastfortress.gp": ("LIFE GAME PTE. LTD. / IM30","LIFE GAME PTE. LTD.（海外发行）/ 北京龙创悦动（IM30产品体系）","已确认","Google Play开发者资料列 LIFE GAME PTE. LTD.；IM30官网 Our Games 列出 Last Fortress Underground。","https://www.im30.net/index.html"),
+    "1274354704": ("FunPlus International AG / FunPlus / KingsGroup","趣加游戏（FunPlus发行，KingsGroup研发体系）","已确认","Apple Lookup核对FunPlus International AG；趣加官方产品页以及Lost Island公告均点名Guns of Glory为FunPlus产品。","https://funplus.com/games/guns-of-glory/"),
 }
 
 
@@ -125,10 +128,10 @@ def build_platform(store, prefix, key, directory, asset_path):
                 sections["turningPoints"] = "未发现可确认的新增重大转折。"
             trends[rank]["summary"] = "\n".join(f"{label}：{sections[field]}" for label,field in (("趋势","development"),("关键转折","turningPoints"),("主力素材","creative")))
         assert trends[rank]["summary"].count("\n") == 2
-        if pid not in old and pid in company_overrides:
+        if pid in company_overrides:
             en, cn, confidence, basis, url = company_overrides[pid]
             enrichment["productCompaniesByRank"][rank].update(en=en, cn=cn, confidence=confidence, basis=basis, source=url)
-        if pid not in old:
+        if pid not in old or pid in company_overrides:
             company = enrichment["productCompaniesByRank"][rank]
             company.update(reviewedAt=DATE, storePublisher=g["developer"])
             company["sources"] = list(dict.fromkeys([g["storeUrl"], company["source"]]))
@@ -197,7 +200,7 @@ brief = {
     "iconBundle":bundles[0],"iconOverrideBundles":bundles[1:],
     "rankingDynamics":{"googlePlay":section("Google Play · Android",f"北京时间 {gh['capturedAt']} 直连抓取",google,gc),
                        "ios":section("App Store · iPhone/iOS",f"Apple RSS updated={ih['updated']}（北京时间 {apple_bj.isoformat()}，源已更新）",ios,ic)},
-    "marketNews":news,"newsMethod":method,"closing":closing,"globalStrategyRevenue":revenue,
+    "marketNews":news,"newsMethod":method,"closing":closing,"globalStrategyRevenue":{k:v for k,v in revenue.items() if k != "sourceTop10Archive"},
     "status":{"googlePlay":gs,"ios":ins},
     "sources":[{"label":"Google Play PlayStoreUi","url":gh["sourceUrl"],"sourceEndpoint":gh["sourceEndpoint"],"capturedAt":gh["capturedAt"],"dataDate":gh["dataDate"],"crossCheck":gh["crossCheck"]},
                {"label":"Apple官方美国区iPhone策略畅销RSS","url":ih["sourceUrl"],"updated":ih["updated"],"sourceDateBeijing":ih["dataDate"],"stale":False},

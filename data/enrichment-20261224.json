@@ -694,11 +694,17 @@
       "source": "https://investor.igg.com/about.php?lang=3"
     },
     "60": {
-      "en": "IM30 / Beijing Longchuang Yuetong",
-      "cn": "北京龙创悦动（IM30）",
+      "en": "LIFE GAME PTE. LTD. / IM30",
+      "cn": "LIFE GAME PTE. LTD.（海外发行）/ 北京龙创悦动（IM30产品体系）",
       "confidence": "已确认",
-      "basis": "Last Fortress 为 IM30 官方产品；LIFE GAME 为海外发行主体。",
-      "source": "https://www.im30.net/en/"
+      "basis": "Google Play开发者资料列 LIFE GAME PTE. LTD.；IM30官网 Our Games 列出 Last Fortress Underground。",
+      "source": "https://www.im30.net/index.html",
+      "reviewedAt": "2026-12-24",
+      "storePublisher": "LIFE GAME PTE. LTD.",
+      "sources": [
+        "https://play.google.com/store/apps/details?id=com.more.lastfortress.gp&hl=en_US&gl=US",
+        "https://www.im30.net/index.html"
+      ]
     }
   },
   "comparisonPolicy": {

@@ -460,7 +460,6 @@
     "previousPeriodSourceUrl": "https://develop.sensortower.com/blog/top-10-worldwide-mobile-games-by-revenue-and-downloads-in-october-2026",
     "yearOverYearSourceUrl": null,
     "sourceEvidence": "Sensor Tower官方2026年11月完整全球手游收入TOP10图表及2026年10月官方榜图",
-    "sourceTop10Archive": "data/sensortower-global-revenue-top10-202611.json",
     "iconBundle": "assets/sensortower-strategy-icons-202611.json",
     "downloadPath": "data/sensortower-global-strategy-revenue-202611.json",
     "updatePolicy": "每个工作日仅检查Sensor Tower是否发布新一期官方全球收入月榜；发布后筛选其中核心策略产品并更新一次，未发布时不改月份或数值。",

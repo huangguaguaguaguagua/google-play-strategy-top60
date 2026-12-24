@@ -376,16 +376,16 @@
       ]
     },
     "52": {
-      "en": "FunPlus / KingsGroup",
-      "cn": "趣加游戏（FunPlus；KingsGroup 研发体系）",
+      "en": "FunPlus International AG / FunPlus / KingsGroup",
+      "cn": "趣加游戏（FunPlus发行，KingsGroup研发体系）",
       "confidence": "已确认",
-      "basis": "Guns of Glory 为 FunPlus/KingsGroup 产品。",
-      "source": "https://funplus.com/",
+      "basis": "Apple Lookup核对FunPlus International AG；趣加官方产品页以及Lost Island公告均点名Guns of Glory为FunPlus产品。",
+      "source": "https://funplus.com/games/guns-of-glory/",
       "reviewedAt": "2026-12-24",
       "storePublisher": "FunPlus International AG",
       "sources": [
         "https://apps.apple.com/us/app/id1274354704",
-        "https://funplus.com/"
+        "https://funplus.com/games/guns-of-glory/"
       ]
     },
     "53": {
@@ -437,16 +437,16 @@
       ]
     },
     "59": {
-      "en": "IM30 / Beijing Longchuang Yuetong / LIFE GAME PTE. LTD.",
-      "cn": "北京龙创悦动（IM30；产品体系）/ LIFE GAME PTE. LTD.（海外发行）",
+      "en": "LIFE GAME PTE. LTD. / IM30",
+      "cn": "LIFE GAME PTE. LTD.（海外发行）/ 北京龙创悦动（IM30产品体系）",
       "confidence": "已确认",
-      "basis": "Apple店铺发行主体为LIFE GAME PTE. LTD.；IM30官方产品页将Last Fortress列为旗下产品，确认实际产品体系归属。",
-      "source": "https://www.im30.net/en/games/84/",
+      "basis": "Apple Lookup核对Life Game发行端；IM30官网 Our Games 产品列表明确收录 Last Fortress Underground。",
+      "source": "https://www.im30.net/index.html",
       "reviewedAt": "2026-12-24",
       "storePublisher": "Life Game Global",
       "sources": [
         "https://apps.apple.com/us/app/id1540557475",
-        "https://www.im30.net/en/games/84/"
+        "https://www.im30.net/index.html"
       ]
     },
     "60": {
