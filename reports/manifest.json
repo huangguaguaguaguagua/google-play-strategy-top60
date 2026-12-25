@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-25",
+      "title": "2026-12-25 美国区策略手游双端市场日报",
+      "summary": "相比12月24日，Google Play 1进1出、23款同位；iOS 7进7出、8款同位，两端榜首均为Kingshot。Dragonfire iOS升至#18而Google持平#43；Conquest双端回落。缺少各店2026-09-26精确90天基准：Google与iOS按本店官方上架字段分别识别1、3款新品；旧作内部待判定，页面照常展示。Google Warpath、iOS Tiles Survive! 前后上架字段与更早同ID在榜记录冲突，已留证，不等于首次上线。",
+      "markdown": "reports/2026-12-25.md",
+      "json": "data/market-brief-20261225.json"
+    },
     {
       "date": "2026-12-24",
       "title": "2026-12-24 美国区策略手游双端市场日报",

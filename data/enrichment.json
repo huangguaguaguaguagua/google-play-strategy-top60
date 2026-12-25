@@ -380,25 +380,25 @@
       "source": "https://www.37games.com/about.html"
     },
     "16": {
-      "en": "VoyagerOne PTE. LTD. / Phantix Games / Yotta Games (suspected product attribution)",
-      "cn": "疑似上海友塔网络（VoyagerOne 法律主体/Phantix 海外品牌）",
-      "confidence": "疑似",
-      "basis": "Police Chief 店铺主体为 VoyagerOne；Phantix 条款确认服务由 VoyagerOne PTE. LTD. 提供，公开公司资料将 VoyagerOne/Phantix 归入 Yotta Games/上海友塔体系；因 Police Chief 尚未出现在友塔官方产品页，保留疑似。",
-      "source": "https://app.w3g.jp/publisher/phantix-games"
-    },
-    "17": {
       "en": "Lilith Games / Farlight Games / Powerfantasy HK Limited",
       "cn": "上海莉莉丝网络（Farlight 海外发行品牌；Powerfantasy 香港主体）",
       "confidence": "已确认",
       "basis": "Google Play 包名和主体指向 Powerfantasy；Farlight 官方商店直接收录 Warline，公开发行信息确认 Farlight 为莉莉丝旗下品牌，故集团归属统一至莉莉丝。",
       "source": "https://store.farlightgames.com/powerfantasy/warline"
     },
+    "17": {
+      "en": "VoyagerOne PTE. LTD. / Phantix Games / Yotta Games (suspected product attribution)",
+      "cn": "疑似上海友塔网络（VoyagerOne 法律主体/Phantix 海外品牌）",
+      "confidence": "疑似",
+      "basis": "Police Chief 店铺主体为 VoyagerOne；Phantix 条款确认服务由 VoyagerOne PTE. LTD. 提供，公开公司资料将 VoyagerOne/Phantix 归入 Yotta Games/上海友塔体系；因 Police Chief 尚未出现在友塔官方产品页，保留疑似。",
+      "source": "https://app.w3g.jp/publisher/phantix-games"
+    },
     "18": {
-      "en": "Lilith Games",
-      "cn": "上海莉莉丝网络（Lilith Games）",
-      "confidence": "已确认",
-      "basis": "Palmon 归属 Lilith Games 产品体系。",
-      "source": "https://www.lilith.com/en"
+      "en": "SparkHaven HK Limited (brand: SparkHaven)",
+      "cn": "SparkHaven HK Limited（中文暂译：星火港；香港法律主体）",
+      "confidence": "主体已确认；母公司未披露",
+      "basis": "Google Play 与隐私政策均指向 SparkHaven HK Limited；按产品名、条款和公开公司资料复核，暂未发现可核验的更高母公司或中国马甲。",
+      "source": "https://www.sparkhavengames.com/privacy/"
     },
     "19": {
       "en": "Scopely / DIGIT Game Studios / Savvy Games Group (PIF)",
@@ -408,18 +408,18 @@
       "source": "https://www.pif.gov.sa/en/news-and-insights/newswire/2023/savvy-games-group-completes-acquisition-of-scopely-for-fourty-nine-billion/"
     },
     "20": {
+      "en": "Lilith Games",
+      "cn": "上海莉莉丝网络（Lilith Games）",
+      "confidence": "已确认",
+      "basis": "Palmon 归属 Lilith Games 产品体系。",
+      "source": "https://www.lilith.com/en"
+    },
+    "21": {
       "en": "Camel Games / Beijing Kemu Software",
       "cn": "北京壳木软件（Camel Games；神州泰岳旗下）",
       "confidence": "已确认",
       "basis": "Camel Games 官网与公司资料均将 Age of Origins 列为壳木产品。",
       "source": "https://www.camelgame.cn/"
-    },
-    "21": {
-      "en": "SparkHaven HK Limited (brand: SparkHaven)",
-      "cn": "SparkHaven HK Limited（中文暂译：星火港；香港法律主体）",
-      "confidence": "主体已确认；母公司未披露",
-      "basis": "Google Play 与隐私政策均指向 SparkHaven HK Limited；按产品名、条款和公开公司资料复核，暂未发现可核验的更高母公司或中国马甲。",
-      "source": "https://www.sparkhavengames.com/privacy/"
     },
     "22": {
       "en": "Lilith Games",
@@ -429,116 +429,116 @@
       "source": "https://www.lilith.com/en"
     },
     "23": {
-      "en": "YOOZOO Games",
-      "cn": "游族网络（YOOZOO）",
-      "confidence": "已确认",
-      "basis": "新加坡商店主体统一到游族网络产品体系。",
-      "source": "https://www.yoozoo.com/about"
-    },
-    "24": {
       "en": "Yotta Games / Phantix",
       "cn": "上海友塔网络（Yotta Games；Phantix 海外品牌）",
       "confidence": "已确认",
       "basis": "The Grand Mafia 官方站使用 yottagames.com，友塔公开资料亦列为自研黑帮 SLG。",
       "source": "https://tgm.yottagames.com/"
     },
+    "24": {
+      "en": "YOOZOO Games",
+      "cn": "游族网络（YOOZOO）",
+      "confidence": "已确认",
+      "basis": "新加坡商店主体统一到游族网络产品体系。",
+      "source": "https://www.yoozoo.com/about"
+    },
     "25": {
-      "en": "FunPlus",
-      "cn": "趣加游戏（FunPlus）",
-      "confidence": "已确认",
-      "basis": "FunPlus 官方产品页收录 Tiles Survive。",
-      "source": "https://funplus.com/games/tiles-survive/"
-    },
-    "26": {
-      "en": "Supercell",
-      "cn": "Supercell（中文常译：超级细胞；腾讯控股）",
-      "confidence": "已确认",
-      "basis": "Clash Royale 为 Supercell 自研运营产品。",
-      "source": "https://supercell.com/en/games/clashroyale/"
-    },
-    "27": {
-      "en": "IM30 / Beijing Longchuang Yuetong",
-      "cn": "北京龙创悦动（IM30）",
-      "confidence": "已确认",
-      "basis": "IM30 官网产品列表包含 Rise of Castles；Long Tech 为海外发行主体。",
-      "source": "https://www.im30.net/en/"
-    },
-    "28": {
       "en": "EWORLD / IYA Games",
       "cn": "益世界（IYA Games；新加坡发行主体）",
       "confidence": "已确认",
       "basis": "多家中国出海行业媒体将 Lands of Jail 明确归为益世界产品。",
       "source": "https://www.baijing.cn/article/52847"
     },
-    "29": {
-      "en": "IGG",
-      "cn": "IGG 集团（中国主体：福州天盟数码）",
+    "26": {
+      "en": "FunPlus",
+      "cn": "趣加游戏（FunPlus）",
       "confidence": "已确认",
-      "basis": "Lords Mobile 为 IGG 核心自研运营产品。",
-      "source": "https://investor.igg.com/about.php?lang=3"
+      "basis": "FunPlus 官方产品页收录 Tiles Survive。",
+      "source": "https://funplus.com/games/tiles-survive/"
     },
-    "30": {
-      "en": "Riot Games",
-      "cn": "拳头游戏（Riot Games；腾讯旗下）",
-      "confidence": "已确认",
-      "basis": "Wild Rift 由 Riot Games 开发运营。",
-      "source": "https://www.riotgames.com/en/who-we-are"
-    },
-    "31": {
-      "en": "Yostar Limited. / Hypergryph",
-      "cn": "悠星（海外发行）/ 鹰角网络（研发与产品体系）",
-      "confidence": "已确认",
-      "basis": "Google Play列明Yostar Limited.为发行主体；Arknights官方全球站由Yostar运营，鹰角网络官方招聘页将《明日方舟》列为公司项目。",
-      "source": "https://career.hypergryph.com/"
-    },
-    "32": {
+    "27": {
       "en": "HAPPY FACTORY PTE. LTD. / A3 GAMES PTE. LTD. / Tap4fun (suspected)",
       "cn": "疑似成都尼毕鲁科技（Happy Factory 法律主体/A3 Games 品牌）",
       "confidence": "疑似",
       "basis": "Google Play 确认法律主体为 HAPPY FACTORY PTE. LTD.，A3Games 隐私政策另披露 A3 GAMES PTE. LTD.；行业产品分析指向 Tap4fun，但缺少官方集团归属公告，故保留疑似。",
       "source": "https://www.a3games.com/privacy_policy/"
     },
-    "33": {
-      "en": "YG Technology FZ-LLC / Yalla Game / Yalla Group",
-      "cn": "YG Technology FZ-LLC（Yalla Game发行体系／Yalla Group）",
+    "28": {
+      "en": "IGG",
+      "cn": "IGG 集团（中国主体：福州天盟数码）",
       "confidence": "已确认",
-      "basis": "Google Play开发者页以YG Technology FZ-LLC为法律主体，并明确以Yalla Game介绍游戏业务；Yalla Group官网将Yalla Game列为集团子公司。",
-      "source": "https://play.google.com/store/apps/dev?id=7399304807843371837&hl=en_US&gl=US"
+      "basis": "Lords Mobile 为 IGG 核心自研运营产品。",
+      "source": "https://investor.igg.com/about.php?lang=3"
     },
-    "34": {
-      "en": "FunPlus",
-      "cn": "趣加游戏（FunPlus）",
+    "29": {
+      "en": "Supercell",
+      "cn": "Supercell（中文常译：超级细胞；腾讯控股）",
       "confidence": "已确认",
-      "basis": "Foundation: Galactic Frontier 为 FunPlus 官方产品。",
-      "source": "https://funplus.com/"
+      "basis": "Clash Royale 为 Supercell 自研运营产品。",
+      "source": "https://supercell.com/en/games/clashroyale/"
     },
-    "35": {
+    "30": {
       "en": "Snowprint Studios / MTG",
       "cn": "Snowprint Studios（中文暂译：雪印工作室；MTG 控股）",
       "confidence": "已确认",
       "basis": "Snowprint 为 Tacticus 研发方，MTG 已取得多数股权。",
       "source": "https://snowprintstudios.com/1632-2/"
     },
-    "36": {
+    "31": {
       "en": "FunPlus / KingsGroup",
       "cn": "趣加游戏（FunPlus；KingsGroup 研发体系）",
       "confidence": "已确认",
       "basis": "Guns of Glory 为 FunPlus/KingsGroup 产品。",
       "source": "https://funplus.com/"
     },
-    "37": {
+    "32": {
+      "en": "Camel Games / Beijing Kemu Software",
+      "cn": "北京壳木软件（Camel Games；神州泰岳旗下）",
+      "confidence": "已确认",
+      "basis": "War and Order 为壳木官方产品。",
+      "source": "https://www.camelgames.com/game/war_and_order"
+    },
+    "33": {
       "en": "LAST ORIGIN STUDIO LIMITED / suspected LONG TECH NETWORK LIMITED (IM30) product lineage",
       "cn": "LAST ORIGIN STUDIO LIMITED发行；疑似龙创悦动（IM30）产品体系",
       "confidence": "疑似",
       "basis": "Google Play店铺、官方服务条款与隐私政策确认法律发行主体为LAST ORIGIN STUDIO LIMITED；Last Shelter品牌、com.more包名体系与既有产品存在关联线索，但未找到足以确认其与LONG TECH NETWORK LIMITED（IM30）股权关系或最终集团的公开材料，因此仅作疑似产品体系标注。",
       "source": "https://www.lastshelter.net/terms.html"
     },
-    "38": {
-      "en": "Camel Games / Beijing Kemu Software",
-      "cn": "北京壳木软件（Camel Games；神州泰岳旗下）",
+    "34": {
+      "en": "YG Technology FZ-LLC / Yalla Game / Yalla Group",
+      "cn": "YG Technology FZ-LLC（Yalla Game发行体系／Yalla Group）",
       "confidence": "已确认",
-      "basis": "War and Order 为壳木官方产品。",
-      "source": "https://www.camelgames.com/game/war_and_order"
+      "basis": "Google Play开发者页以YG Technology FZ-LLC为法律主体，并明确以Yalla Game介绍游戏业务；Yalla Group官网将Yalla Game列为集团子公司。",
+      "source": "https://play.google.com/store/apps/dev?id=7399304807843371837&hl=en_US&gl=US"
+    },
+    "35": {
+      "en": "IM30 / Beijing Longchuang Yuetong",
+      "cn": "北京龙创悦动（IM30）",
+      "confidence": "已确认",
+      "basis": "IM30 官网产品列表包含 Rise of Castles；Long Tech 为海外发行主体。",
+      "source": "https://www.im30.net/en/"
+    },
+    "36": {
+      "en": "FunPlus",
+      "cn": "趣加游戏（FunPlus）",
+      "confidence": "已确认",
+      "basis": "Foundation: Galactic Frontier 为 FunPlus 官方产品。",
+      "source": "https://funplus.com/"
+    },
+    "37": {
+      "en": "ENJOY GAME LIMITED (store brand: RATING GAME)",
+      "cn": "ENJOY GAME LIMITED（中文暂译：乐享游戏；RATING GAME 店铺品牌）",
+      "confidence": "主体已确认；母公司未披露",
+      "basis": "Google Play 的“关于开发者”确认法律主体为 ENJOY GAME LIMITED，RATING GAME 仅为店铺显示名；本轮未发现可核验的更高母公司。",
+      "source": "https://play.google.com/store/apps/details?id=com.ratinghope.gplay&hl=en_US"
+    },
+    "38": {
+      "en": "Riot Games",
+      "cn": "拳头游戏（Riot Games；腾讯旗下）",
+      "confidence": "已确认",
+      "basis": "Wild Rift 由 Riot Games 开发运营。",
+      "source": "https://www.riotgames.com/en/who-we-are"
     },
     "39": {
       "en": "FunPlus / KingsGroup",
@@ -548,25 +548,25 @@
       "source": "https://funplus.com/"
     },
     "40": {
-      "en": "FunPlus / KingsGroup",
-      "cn": "趣加游戏（FunPlus；KingsGroup 研发体系）",
+      "en": "RiverGame / Beijing RiverGame Technology",
+      "cn": "北京江娱互动（RiverGame）",
       "confidence": "已确认",
-      "basis": "Stormshot 为 FunPlus 官方产品。",
-      "source": "https://funplus.com/"
+      "basis": "Top Heroes 为 RiverGame/江娱互动产品。",
+      "source": "https://www.rivergame.net/zh/about.html"
     },
     "41": {
-      "en": "ENJOY GAME LIMITED (store brand: RATING GAME)",
-      "cn": "ENJOY GAME LIMITED（中文暂译：乐享游戏；RATING GAME 店铺品牌）",
-      "confidence": "主体已确认；母公司未披露",
-      "basis": "Google Play 的“关于开发者”确认法律主体为 ENJOY GAME LIMITED，RATING GAME 仅为店铺显示名；本轮未发现可核验的更高母公司。",
-      "source": "https://play.google.com/store/apps/details?id=com.ratinghope.gplay&hl=en_US"
-    },
-    "42": {
       "en": "ITERFLOR PTE. LTD.",
       "cn": "ITERFLOR PTE. LTD.（新加坡研发与发行主体；更上层集团未确认）",
       "confidence": "已确认",
       "basis": "Google Play开发者信息、Last Human专属隐私政策与服务条款均列ITERFLOR PTE. LTD.为运营主体；新加坡公开企业记录可核验同名法律主体。未发现足以确认更上层集团的官方证据，因此不继续外推。",
       "source": "https://iterflor.com/lh/terms/en/privacy.html"
+    },
+    "42": {
+      "en": "Yostar Limited. / Hypergryph",
+      "cn": "悠星（海外发行）/ 鹰角网络（研发与产品体系）",
+      "confidence": "已确认",
+      "basis": "Google Play列明Yostar Limited.为发行主体；Arknights官方全球站由Yostar运营，鹰角网络官方招聘页将《明日方舟》列为公司项目。",
+      "source": "https://career.hypergryph.com/"
     },
     "43": {
       "en": "Warner Bros. Games Boston / Warner Bros. Discovery",
@@ -579,15 +579,15 @@
       "en": "FunPlus / KingsGroup",
       "cn": "趣加游戏（FunPlus；KingsGroup 研发体系）",
       "confidence": "已确认",
-      "basis": "State of Survival 为 FunPlus/KingsGroup 核心产品。",
+      "basis": "Stormshot 为 FunPlus 官方产品。",
       "source": "https://funplus.com/"
     },
     "45": {
-      "en": "RiverGame / Beijing RiverGame Technology",
-      "cn": "北京江娱互动（RiverGame）",
+      "en": "FunPlus / KingsGroup",
+      "cn": "趣加游戏（FunPlus；KingsGroup 研发体系）",
       "confidence": "已确认",
-      "basis": "Top Heroes 为 RiverGame/江娱互动产品。",
-      "source": "https://www.rivergame.net/zh/about.html"
+      "basis": "State of Survival 为 FunPlus/KingsGroup 核心产品。",
+      "source": "https://funplus.com/"
     },
     "46": {
       "en": "Yotta Games / Phantix",
@@ -604,39 +604,39 @@
       "source": "https://www.krafton.com/en/news/press/krafton-acquires-5minlab-developers-of-smash-legends/"
     },
     "48": {
-      "en": "RiverGame / Beijing RiverGame Technology",
-      "cn": "北京江娱互动（RiverGame）",
+      "en": "LeyiGames / Shenzhen Leyi Network Co., Ltd. / APPLOVIN CYPRUS LIMITED",
+      "cn": "LeyiGames（店铺品牌）/ 深圳乐易网络（产品体系）/ APPLOVIN CYPRUS LIMITED（Google Play法律主体）",
       "confidence": "已确认",
-      "basis": "Top War 为 RiverGame/江娱互动代表产品。",
-      "source": "https://www.rivergame.net/zh/about.html"
+      "basis": "Google Play列明LeyiGames为店铺品牌、APPLOVIN CYPRUS LIMITED为开发者法律主体；Leyi官网以Shenzhen Leyi Network Co., Ltd.介绍其模拟策略游戏业务。未据此延伸推断当前更上层集团归属。",
+      "source": "https://www.leyinetwork.com/"
     },
     "49": {
-      "en": "Lilith Games",
-      "cn": "上海莉莉丝网络（Lilith Games）",
-      "confidence": "已确认",
-      "basis": "产品、店铺主体和官方产品页均归莉莉丝。",
-      "source": "https://www.lilith.com/"
-    },
-    "50": {
       "en": "Lessmore GmbH / Miniclip / Tencent",
       "cn": "Lessmore（Miniclip 旗下；最终归属腾讯集团）",
       "confidence": "已确认",
       "basis": "Forge Master 开发主体为 Lessmore GmbH；Lessmore 已于 2024 年底被 Miniclip 收购，Miniclip 为腾讯旗下游戏公司。",
       "source": "https://investgame.net/news/digest/weekly-digest-10/"
     },
+    "50": {
+      "en": "RiverGame / Beijing RiverGame Technology",
+      "cn": "北京江娱互动（RiverGame）",
+      "confidence": "已确认",
+      "basis": "Top War 为 RiverGame/江娱互动代表产品。",
+      "source": "https://www.rivergame.net/zh/about.html"
+    },
     "51": {
+      "en": "Lilith Games",
+      "cn": "上海莉莉丝网络（Lilith Games）",
+      "confidence": "已确认",
+      "basis": "产品、店铺主体和官方产品页均归莉莉丝。",
+      "source": "https://www.lilith.com/"
+    },
+    "52": {
       "en": "Dorado Games / Stillfront Supremacy Ltd / Stillfront Group",
       "cn": "Dorado Games（研发）/ Stillfront Supremacy（发行）/ Stillfront Group",
       "confidence": "已确认",
       "basis": "Google Play美国区商品页列发行主体Stillfront Supremacy Ltd；Dorado Games官方产品页收录Supremacy: World War 3；Stillfront官方确认2014年收购Dorado Games。",
       "source": "https://www.stillfront.com/en/stillfront-group-to-acquire-doradogames/"
-    },
-    "52": {
-      "en": "LeyiGames / Shenzhen Leyi Network Co., Ltd. / APPLOVIN CYPRUS LIMITED",
-      "cn": "LeyiGames（店铺品牌）/ 深圳乐易网络（产品体系）/ APPLOVIN CYPRUS LIMITED（Google Play法律主体）",
-      "confidence": "已确认",
-      "basis": "Google Play列明LeyiGames为店铺品牌、APPLOVIN CYPRUS LIMITED为开发者法律主体；Leyi官网以Shenzhen Leyi Network Co., Ltd.介绍其模拟策略游戏业务。未据此延伸推断当前更上层集团归属。",
-      "source": "https://www.leyinetwork.com/"
     },
     "53": {
       "en": "Tencent / TiMi Studio Group / Level Infinite",
@@ -646,34 +646,6 @@
       "source": "https://www.levelinfinite.com/game/age-of-empires-mobile/"
     },
     "54": {
-      "en": "Warner Bros. Games Boston / Warner Bros. Discovery",
-      "cn": "华纳兄弟游戏波士顿工作室（华纳兄弟探索集团旗下）",
-      "confidence": "已确认",
-      "basis": "WB Games 官方资料明确 Game of Thrones: Conquest 由波士顿工作室开发；工作室隶属 Warner Bros. Games，并统一追溯至 Warner Bros. Discovery。",
-      "source": "https://careers.wbd.com/global/en/warner-bros-games-boston"
-    },
-    "55": {
-      "en": "CYBERJOY LIMITED (store brand: CyberJoy Games)",
-      "cn": "CYBERJOY LIMITED（中文暂译：赛博欢乐；香港法律主体）",
-      "confidence": "主体已确认；母公司未披露",
-      "basis": "Google Play 与 App Store 均确认法律主体为 CYBERJOY LIMITED、店铺品牌为 CyberJoy Games；本轮未发现可核验的更高母公司或其他马甲。",
-      "source": "https://play.google.com/store/apps/details?id=com.cyberjoy.galaxydefense&hl=en_US"
-    },
-    "56": {
-      "en": "Voodoo",
-      "cn": "Voodoo（法国移动游戏公司）",
-      "confidence": "已确认",
-      "basis": "产品和店铺主体均为Voodoo。",
-      "source": "https://www.voodoo.io/"
-    },
-    "57": {
-      "en": "Panteon Yazilim Oyun Egitim Teknolojileri ve Hizmetleri A.S.",
-      "cn": "Panteon（中文音译：潘特恩；土耳其法律主体）",
-      "confidence": "主体已确认；未发现控股母公司",
-      "basis": "Panteon 官网确认 Raid Rush 为自研产品并披露完整法律主体；Teknasyon 官方将 Panteon 表述为独立工作室战略合作伙伴，因此不误写为母子公司。",
-      "source": "https://www.panteon.games/"
-    },
-    "58": {
       "en": "FARLIGHT / Farlight Games / Lilith Games",
       "cn": "莉莉丝（Farlight Games 全球发行品牌）",
       "confidence": "已确认",
@@ -686,34 +658,62 @@
         "https://www.farlightgames.com/about/"
       ]
     },
-    "59": {
+    "55": {
+      "en": "Panteon Yazilim Oyun Egitim Teknolojileri ve Hizmetleri A.S.",
+      "cn": "Panteon（中文音译：潘特恩；土耳其法律主体）",
+      "confidence": "主体已确认；未发现控股母公司",
+      "basis": "Panteon 官网确认 Raid Rush 为自研产品并披露完整法律主体；Teknasyon 官方将 Panteon 表述为独立工作室战略合作伙伴，因此不误写为母子公司。",
+      "source": "https://www.panteon.games/"
+    },
+    "56": {
+      "en": "Voodoo",
+      "cn": "Voodoo（法国移动游戏公司）",
+      "confidence": "已确认",
+      "basis": "产品和店铺主体均为Voodoo。",
+      "source": "https://www.voodoo.io/"
+    },
+    "57": {
       "en": "IGG",
       "cn": "IGG 集团（中国主体：福州天盟数码）",
       "confidence": "已确认",
       "basis": "Doomsday 为 IGG 产品体系。",
       "source": "https://investor.igg.com/about.php?lang=3"
     },
-    "60": {
-      "en": "LIFE GAME PTE. LTD. / IM30",
-      "cn": "LIFE GAME PTE. LTD.（海外发行）/ 北京龙创悦动（IM30产品体系）",
+    "58": {
+      "en": "CYBERJOY LIMITED (store brand: CyberJoy Games)",
+      "cn": "CYBERJOY LIMITED（中文暂译：赛博欢乐；香港法律主体）",
+      "confidence": "主体已确认；母公司未披露",
+      "basis": "Google Play 与 App Store 均确认法律主体为 CYBERJOY LIMITED、店铺品牌为 CyberJoy Games；本轮未发现可核验的更高母公司或其他马甲。",
+      "source": "https://play.google.com/store/apps/details?id=com.cyberjoy.galaxydefense&hl=en_US"
+    },
+    "59": {
+      "en": "Warner Bros. Games Boston / Warner Bros. Discovery",
+      "cn": "华纳兄弟游戏波士顿工作室（华纳兄弟探索集团旗下）",
       "confidence": "已确认",
-      "basis": "Google Play开发者资料列 LIFE GAME PTE. LTD.；IM30官网 Our Games 列出 Last Fortress Underground。",
+      "basis": "WB Games 官方资料明确 Game of Thrones: Conquest 由波士顿工作室开发；工作室隶属 Warner Bros. Games，并统一追溯至 Warner Bros. Discovery。",
+      "source": "https://careers.wbd.com/global/en/warner-bros-games-boston"
+    },
+    "60": {
+      "en": "IM30 / Beijing Longchuang Yuetong",
+      "cn": "北京龙创悦动（IM30产品体系）",
+      "confidence": "已确认",
+      "basis": "Google Play产品页与IM30官方游戏列表对应，且IM30官方隐私政策明确覆盖Last Shelter: Survival；不把结论自动外推到不同App ID的War Z。",
       "source": "https://www.im30.net/index.html",
-      "reviewedAt": "2026-12-24",
-      "storePublisher": "LIFE GAME PTE. LTD.",
+      "reviewedAt": "2026-12-25",
+      "storePublisher": "Make Time More Interesting Network Limited",
       "sources": [
-        "https://play.google.com/store/apps/details?id=com.more.lastfortress.gp&hl=en_US&gl=US",
+        "https://play.google.com/store/apps/details?id=com.more.dayzsurvival.gp&hl=en_US&gl=US",
         "https://www.im30.net/index.html"
       ]
     }
   },
   "comparisonPolicy": {
-    "baselineDate": "2026-09-25",
-    "currentDate": "2026-12-24",
+    "baselineDate": "2026-09-26",
+    "currentDate": "2026-12-25",
     "new": "当前榜单日期前90天内按Google Play美国区商品页released日期上架，且当前进入TOP60。",
     "surge": "上架早于90天窗口、精确基准日已在同口径TOP60，且baselineRank-currentRank>5。",
-    "normal": "不满足新品条件；缺少精确基准的较老产品内部保留pending，页面按常规展示。",
-    "pending": "精确同口径90天基准可用，无pending记录。",
-    "baselineAvailable": true
+    "normal": "不满足新品或飙升条件；无精确基准时，旧作内部标记pending。",
+    "pending": "无9月26日精确同口径快照，上架早于窗口的产品内部待判定，网页按常规展示。",
+    "baselineAvailable": false
   }
 }
