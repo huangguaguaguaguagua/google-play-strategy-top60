@@ -24,9 +24,9 @@ def save(path, data):
 
 
 news_values = [
-    ("生存城建 / 节日活动","2026-12-25","Whiteout Survival 发布 Starlight Dreamer","Century Games 发布圣诞主题活动预告，主题为向星星许愿；公开页未披露收入数据。","产品仍为双端#2。可用后续连续快照验证节日内容与头部稳定是否同窗，不能把当前榜位拆成活动贡献。","Century Games 官方","https://www.centurygames.com/whiteout-survival-starlight-dreamer/"),
+    ("生存城建 / 节日活动","2026-12-24","Whiteout Survival 发布 Starlight Dreamer","Century Games 发布圣诞主题活动预告，主题为向星星许愿；公开页未披露收入数据。","产品仍为双端#2。可用后续连续快照验证节日内容与头部稳定是否同窗，不能把当前榜位拆成活动贡献。","Century Games 官方","https://www.centurygames.com/whiteout-survival-starlight-dreamer/"),
     ("IP策略 / 限时兑换","2026-12-18","Dragonfire 开启 Great Winter Feast","WB Games 给出的活动期为12月24日至31日，限时市场使用 Winter’s Charms。","iOS #29→#18，Android #43持平；与同IP Conquest 双端下行形成对照。","Game of Thrones: Dragonfire 官方","https://news.gotdragonfire.com/great-winter-feast-holiday-special-events/"),
-    ("回合制战术 / 更新","2026-12-25","Limbus Company 发布圣诞签到更新通知","Project Moon 的 Steam 公告公开12月24日更新，修订圣诞签到活动的解锁与计时说明。","同日窗口内iOS回到#36；Steam能确认产品活动节点，但不证明美国iOS付费涨幅由此造成。","Project Moon 官方 Steam 公告","https://store.steampowered.com/news/app/1973530?emclan=103582791473108638&emgid=667256672057558031"),
+    ("回合制战术 / 更新","2026-12-24","Limbus Company 发布圣诞签到更新通知","Project Moon 的 Steam 公告公开12月24日更新，修订圣诞签到活动的解锁与计时说明。","更新窗口内iOS回到#36；Steam能确认产品活动节点，但不证明美国iOS付费涨幅由此造成。","Project Moon 官方 Steam 公告","https://store.steampowered.com/news/app/1973530?emclan=103582791473108638&emgid=667256672057558031"),
     ("新品 / 放置策略","2026-12-17","Skyblade 开启正式服务器与首发奖励","发行方确认12月17日开服，并公布预注册奖励、首周抽取资源及连续登录奖励。","iOS首次在本项目可见快照入榜#54，仍处首发验证；观察首发奖励窗口之后是否留榜。","Skyblade／Boltray 官方","https://skyblade.boltray.com/news/249"),
     ("城建4X / 节日兑换","2026-12-22","Kingshot 冬日礼品商店延续至12月29日","Century Games 将 Winter Gift Shop 的截止时间写为12月29日23:59 UTC，并列出12月22日起的节日玩法。","Kingshot双端仍居首；后续更值得对照兑换结束前后的名次，以及 Whiteout Survival 的头部表现。","Century Games 官方","https://www.centurygames.com/kingshot-event-preview/"),
     ("联盟4X / 跨服赛季","2026-12-08","万国觉醒 March of the Legions 进入计划开启日","RoK Builder 12月22日更新汇编，引用莉莉丝官方预告列出12月25日正式剧情开启，实际王国安排以游戏内通知为准。","iOS从#21退至#25，Android #22不变；只能等待赛季开启后连续观测，不能借计划日期归因。","RoK Builder（附官方预告）","https://rokbuilder.com/news/december-2026-event-rotation/"),
