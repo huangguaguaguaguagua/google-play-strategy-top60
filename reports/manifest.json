@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-29",
+      "title": "2026-12-29 美国区策略手游双端市场日报",
+      "summary": "较12月28日，Google Play 1进1出、21款同位；iOS 4进4出、6款同位。Conquest iOS #48→#23、Android #40→#55；Tiles Survive! 双端升至前30；Kingshot与Whiteout Survival 双端稳居前二。两店2026-09-30精确基准均有效：Android新品1、飙升12；iOS新品1、飙升12。",
+      "markdown": "reports/2026-12-29.md",
+      "json": "data/market-brief-20261229.json"
+    },
     {
       "date": "2026-12-28",
       "title": "2026-12-28 美国区策略手游双端市场日报",
