@@ -68,6 +68,7 @@ COMPANY = {
     "1411917616": ("Make Time More Interesting Network Limited / IM30", "Make Time More Interesting Network Limited（iOS销售主体）／北京龙创悦动（IM30产品体系）", "已核验销售主体和产品体系；法律关系未确认", "美国区Apple Lookup销售主体和开发者均为Make Time More Interesting Network Limited，并链接IM30官网。旧记录中的Long Tech Network Limited不再作为该iOS版当前销售主体；两法律主体具体关系未确认。", "https://itunes.apple.com/lookup?id=1411917616&country=us"),
     "1570095804": ("TAP4FUN (HONGKONG) LIMITED / Tap4fun", "成都尼毕鲁科技（Tap4fun产品体系）", "已确认产品体系", "Apple Lookup列香港销售主体；Tap4fun官网产品目录收录本作，不能仅以相似塔防标题合并别作。", "https://www.tap4fun.com/en"),
     "1479198816": ("River Game HK Limited / RiverGame", "北京江娱互动（RiverGame产品体系）", "已确认产品体系", "Apple Lookup列River Game HK Limited并链接RiverGame官网，官方产品资料收录本作；不将香港销售主体和Top Lords的GAME SPARK等同。", "https://www.rivergame.net/zh/about.html"),
+    "1465860096": ("TAP4FUN (HONGKONG) LIMITED / Tap4fun", "成都尼毕鲁科技（Tap4fun产品体系）", "已确认产品体系", "美国区Apple店铺列香港销售主体；Tap4fun官方产品目录收录Kiss of War。只用本店卖家字段描述iOS发行。", "https://www.tap4fun.com/en"),
 }
 
 LIFECYCLE = {
@@ -86,6 +87,22 @@ WATCH = {
     "672150402": "未来两份有效iOS快照若连续留在前50，再观察第95季结束和节日奖励退场是否对应不同变化。",
     "6738109752": "先等Gem Pop开放时间明确，再看它与核能阶段更新是否分别对应后续两店名次；当前优先验证前30留榜。",
     "com.funplus.ts.global": "未来两份Android榜先验前30留榜；没有本店Gem Pop开放记录前，不把iOS版本预告当作Android归因。",
+}
+
+TURNING = {
+    "Last Human: Final Stand": "Google Play记录8月19日上架，10月19日有商品页更新；公开说明未确认之后有改变产品阶段的重大系统转折。",
+    "Last Shelter: War Z": "Google美国区8月26日版本加入联盟玩法与Doomsday Transport；这是当时可核验的内容节点，不能解释12月榜位，未发现近期重大结构性转折。",
+    "Sea War: Uboat Raid": "未发现可确认的近期重大转折。潜艇短局与基地长线是持续存在的两个产品层次；两端名次每期独立记录，不用作运营节点的因果证据。",
+    "Infinity Kingdom": "官方12月8日预告3.0.2于12月11日上线，包含Warfront Breakthrough、队伍预设与活动调整；新模式和编队工具可核验，其后榜位贡献未证实。",
+    "Draft Showdown": "12月24日版预告27日开放Discosaurus；需集齐头、躯干与尾巴化石才可召唤，给对局加入多步收集决策。两端表现分化，不能量化新单位贡献。",
+    "RAID: Shadow Legends": "2019年首发用高规格角色美术和冠军收集区别于轻量卡牌，之后加入实时竞技场。8月19日至11月10日的Echoes of Oz联动已结束，不用于解释12月位移。",
+    "The Battle Cats": "PONOS于11月26日开启PAC-MAN联动，提供限定角色及关卡，是长期运营中可核验的IP节点；未发现与当前榜次同步的产品转折。",
+    "Puzzles & Chaos: Frozen Castle": "未发现可确认的近期重大转折。冰封奇幻包装区分同类产品，但不能凭相邻榜位判断三消入口或联盟运营发生变化。",
+    "Summoners War": "12月10日开发者说明公布迷你游戏广场、内容减负与计划2027年1月生效的竞技场调整；公布不等于已实装，不能据此解释当前榜位。",
+    "Rise of Castles: Fire and War": "美国iOS 12月23日版本仅列优化和修复。12月29日回到iOS第53、Android同产品第37；这不是已证实的版本拉升。",
+    "Bloons TD 6": "10月6日57.0版加入Sniper Paragon S.P.I.D.E.R. Monkey、社区地图Ship Capture及平衡调整；属于成熟期内容扩充，不作为12月回榜的已知原因。",
+    "Idle Heroes - Idle Games": "DHGames官方发展史记录2018年进入83个国家畅销TOP10、在37个国家登顶。2026年十周年仍用登录和回归机制，未发现近期结构性转折。",
+    "Boom Beach: War Strategy Game": "特遣队行动把单人异步掠夺扩展到协作；Warships 在主基地外增加独立赛季科技树与配对。2026年夏季HQ29和驻防扩展是既有版本节点，不解释年底回榜。",
 }
 
 CLOSING = [
@@ -140,13 +157,15 @@ def build_platform(store, prefix, key, directory, manifest):
             assert comp["classificationBasis"] == "releaseDate" and comp["evidenceUrl"]
         for audit in ("sourceAudit", "lifecycleAudit"):
             assert t[audit]["reviewedAt"] == DATE and t[audit]["sources"]
+        if g["gameName"] in TURNING:
+            t["sections"]["turningPoints"] = TURNING[g["gameName"]]
+            t["lifecycleAudit"].update(changeReason="将历史版本节点与当天排名拆开；移除沿用的相对日期和旧名次。")
         if pid in LIFECYCLE:
             i, note = LIFECYCLE[pid]
             title, url = NEWS[i][2], NEWS[i][-1]
             section = t["sections"]
             if note not in section["turningPoints"]:
                 section["turningPoints"] += " " + note
-            t["summary"] = "\n".join(label + "：" + section[field] for label, field in (("趋势", "development"), ("关键转折", "turningPoints"), ("主力素材", "creative")))
             evidence = {"label": title, "url": url, "type": "primary"}
             audit = t["lifecycleAudit"]
             if evidence not in audit["sources"]:
@@ -154,9 +173,11 @@ def build_platform(store, prefix, key, directory, manifest):
             audit.update(changeReason="复核产品当期运营节点；没有从相邻榜位推断活动效果。", evidenceNote=note)
         if pid in WATCH:
             t["sections"]["watch"] = WATCH[pid]
+        t["summary"] = "\n".join(label + "：" + t["sections"][field] for label, field in (("趋势", "development"), ("关键转折", "turningPoints"), ("主力素材", "creative")))
         assert t["summary"].count("\n") == 2
         if pid not in prev:
             assert pid in COMPANY
+        if pid in COMPANY:
             en, cn, confidence, basis, url = COMPANY[pid]
             lookup_url = f"https://itunes.apple.com/lookup?id={pid}&country=us" if prefix else g["storeUrl"]
             extra = ["https://www.im30.net/about.html"] if pid == "1411917616" else []
