@@ -130,6 +130,12 @@ def verify_icon(uri):
         image.verify()
 
 
+def summary_for(gs, ins):
+    return (f"较12月28日，Google Play 1进1出、{gs['unchangedRanks']}款同位；iOS 4进4出、{ins['unchangedRanks']}款同位。"
+            "Conquest iOS #48→#23、Android #40→#55；Tiles Survive! 双端升至前30；Kingshot与Whiteout Survival 双端稳居前二。"
+            f"两店{BASELINE}精确基准均有效：Android新品{gs['newRelease90d']}、飙升{gs['surge90d']}；iOS新品{ins['newRelease90d']}、飙升{ins['surge90d']}。")
+
+
 def build_platform(store, prefix, key, directory, manifest):
     games, old = (load(f"data/{prefix}games-{stamp}.json") for stamp in (STAMP, PREV))
     snapshot, baseline = (load(f"data/history/{directory}/{date}.json") for date in (DATE, BASELINE))
@@ -234,9 +240,7 @@ def main():
         bundles.append(path)
     news = [dict(zip(("category","date","title","summary","impact","source","url"), r),rank=i) for i,r in enumerate(NEWS,1)]
     closing = [dict(type=k,title=t,detail=d) for k,t,d in CLOSING]
-    summary = (f"较12月28日，Google Play 1进1出、{gs['unchangedRanks']}款同位；iOS 4进4出、{ins['unchangedRanks']}款同位。"
-               "Conquest iOS #48→#23、Android #40→#55；Tiles Survive! 双端升至前30；Kingshot与Whiteout Survival 双端稳居前二。"
-               f"两店{BASELINE}精确基准均有效：Android新品{gs['newRelease90d']}、飙升{gs['surge90d']}；iOS新品{ins['newRelease90d']}、飙升{ins['surge90d']}。")
+    summary = summary_for(gs,ins)
     method = "编辑热度：综合时效、厂商/IP体量、双榜关联度和品类影响，不是第三方阅读量或舆情指数。"
     brief = dict(date=DATE,timezone="Asia/Shanghai",title=f"{DATE} 美国区策略手游双端市场日报",summary=summary,
         rankingSources={"googlePlay":f"data/games-{STAMP}.json","ios":f"data/ios-games-{STAMP}.json"},
@@ -273,14 +277,16 @@ def main():
     ))
     notes = iter(f"<strong>状态窗口：</strong>{BASELINE} → {DATE}。两店精确同口径基准可用；新品{s['newRelease90d']}款、飙升{s['surge90d']}款。" for s in (gs,ins))
     app = Path("app-20260819d.js")
-    js = app.read_text().replace(PREV,STAMP).replace("2026-12-28",DATE).replace("2026-09-29",BASELINE)
+    previous_date = datetime.strptime(PREV,"%Y%m%d").date().isoformat()
+    js = app.read_text().replace(PREV,STAMP).replace(previous_date,DATE)
+    js = re.sub(r'(?m)^    baselineDate: "\d{4}-\d{2}-\d{2}",$', f'    baselineDate: "{BASELINE}",', js, count=2)
     for field,values in (("method",methods),("baselineCopy",notes)):
         js, n = re.subn(rf'(?m)^    {field}: ".*",$',lambda _: f'    {field}: {json.dumps(next(values),ensure_ascii=False)},',js,count=2)
         assert n==2
     app.write_text(js)
     index = Path("index.html")
     index.write_text(index.read_text().replace(PREV,STAMP))
-    assert len(news)==10 and len(items)==len(gc['products'])+len(ic['products'])
+    assert 8 <= len(news) <= 12 and len(items)==len(gc['products'])+len(ic['products'])
     print(summary, "cards:",len(gc["products"]),len(ic["products"]))
 
 

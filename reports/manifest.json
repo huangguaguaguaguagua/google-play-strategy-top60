@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-30",
+      "title": "2026-12-30 美国区策略手游双端市场日报",
+      "summary": "较12月29日，Android 1进1出、24款同位；iOS 5进5出、13款同位。Top Heroes Android #36→#30、iOS回榜#54；Forge Master同升至#54/#28；Draft Showdown则#46→#41与#31→#39反向。两店2026-10-01精确基准均可用：Android新品1、飙升15；iOS新品1、飙升15。",
+      "markdown": "reports/2026-12-30.md",
+      "json": "data/market-brief-20261230.json"
+    },
     {
       "date": "2026-12-29",
       "title": "2026-12-29 美国区策略手游双端市场日报",
