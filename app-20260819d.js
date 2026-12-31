@@ -1,6 +1,6 @@
 "use strict";
 
-const CACHE_VERSION = "20261231b";
+const CACHE_VERSION = "20261231c";
 const MARKET_BRIEF_PATH = "data/market-brief-20261231.json";
 const REPORTS_MANIFEST_PATH = "reports/manifest.json";
 const GLOBAL_REVENUE_PATH = "data/sensortower-global-strategy-revenue-latest.json";
