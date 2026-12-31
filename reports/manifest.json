@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2026-12-31",
+      "title": "2026-12-31 美国区策略手游双端市场日报",
+      "summary": "较12月30日，Android 1进1出、17款同位；iOS 4进4出、11款同位。Kingshot与Whiteout Survival仍为双端前二；Last Throne首入Android第60，Summoners War升24位到iOS第22。两店2026-10-02精确基准齐全：Android新品2、飙升12；iOS新品2、飙升19。",
+      "markdown": "reports/2026-12-31.md",
+      "json": "data/market-brief-20261231.json"
+    },
     {
       "date": "2026-12-30",
       "title": "2026-12-30 美国区策略手游双端市场日报",

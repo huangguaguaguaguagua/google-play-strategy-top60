@@ -115,6 +115,11 @@ CLOSING = [
 ]
 
 
+FIRST_SEEN = set()
+DEVELOPMENT = {}
+COMPANY_EXTRA = {}
+
+
 def load(path):
     return json.loads(Path(path).read_text())
 
@@ -163,6 +168,8 @@ def build_platform(store, prefix, key, directory, manifest):
             assert comp["classificationBasis"] == "releaseDate" and comp["evidenceUrl"]
         for audit in ("sourceAudit", "lifecycleAudit"):
             assert t[audit]["reviewedAt"] == DATE and t[audit]["sources"]
+        if pid in DEVELOPMENT:
+            t["sections"]["development"] = DEVELOPMENT[pid]
         if g["gameName"] in TURNING:
             t["sections"]["turningPoints"] = TURNING[g["gameName"]]
             t["lifecycleAudit"].update(changeReason="将历史版本节点与当天排名拆开；移除沿用的相对日期和旧名次。")
@@ -187,6 +194,7 @@ def build_platform(store, prefix, key, directory, manifest):
             en, cn, confidence, basis, url = COMPANY[pid]
             lookup_url = f"https://itunes.apple.com/lookup?id={pid}&country=us" if prefix else g["storeUrl"]
             extra = ["https://www.im30.net/about.html"] if pid == "1411917616" else []
+            extra.extend(COMPANY_EXTRA.get(pid, []))
             enrichment["productCompaniesByRank"][rank].update(en=en, cn=cn, confidence=confidence, basis=basis, source=url, reviewedAt=DATE, storePublisher=g["developer"], sources=list(dict.fromkeys([g["storeUrl"], lookup_url, url, *extra])))
         if pid in prev:
             moved[pid] = prev[pid]["rank"] - g["rank"]
@@ -195,7 +203,7 @@ def build_platform(store, prefix, key, directory, manifest):
     for pid, note in NOTES[store].items():
         cur, old_row = now.get(pid), prev.get(pid)
         if not old_row:
-            kind, label = "entry", f"回榜 #{cur['rank']}"
+            kind, label = "entry", f"{'首次进榜' if pid in FIRST_SEEN else '回榜'} #{cur['rank']}"
         elif not cur:
             kind, label = "exit", f"从 #{old_row['rank']} 掉榜｜当前不在TOP60"
         else:
