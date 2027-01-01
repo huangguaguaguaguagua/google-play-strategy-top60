@@ -143,10 +143,14 @@ def summary_for(gs, ins):
 
 def build_platform(store, prefix, key, directory, manifest):
     games, old = (load(f"data/{prefix}games-{stamp}.json") for stamp in (STAMP, PREV))
-    snapshot, baseline = (load(f"data/history/{directory}/{date}.json") for date in (DATE, BASELINE))
+    snapshot = load(f"data/history/{directory}/{DATE}.json")
+    baseline_file = Path(f"data/history/{directory}/{BASELINE}.json")
+    baseline_available = baseline_file.exists()
+    baseline = load(baseline_file) if baseline_available else {"store":directory,"country":"US","rankings":[]}
     now, prev = ({str(g[key]): g for g in rows} for rows in (games, old))
     r90 = {str(g[key]): g["rank"] for g in baseline["rankings"]}
-    assert len(now) == len(prev) == len(r90) == 60 and list(now) == [str(g[key]) for g in snapshot["rankings"]]
+    assert len(now) == len(prev) == 60 and len(r90) == (60 if baseline_available else 0)
+    assert list(now) == [str(g[key]) for g in snapshot["rankings"]]
     assert [g["rank"] for g in games] == list(range(1, 61))
     assert all(s["store"] == directory and s["country"] == "US" for s in (snapshot, baseline))
     assert snapshot["dataDate"] == DATE
@@ -162,6 +166,8 @@ def build_platform(store, prefix, key, directory, manifest):
             verify_icon(images[f"{int(g['assetRank']):02d}_{suffix}"])
         fresh = BASELINE <= g["releaseDateIso"] <= DATE
         expected = "new" if fresh else "surge" if r90.get(pid, 0) - g["rank"] > 5 else "normal"
+        if not fresh and not baseline_available and g["releaseDateIso"] < BASELINE:
+            expected = "pending"
         comp = g["comparison90d"]
         assert comp["status"] == expected and comp["baselineDate"] == BASELINE and comp["evidence"]
         if fresh:
@@ -222,7 +228,7 @@ def build_platform(store, prefix, key, directory, manifest):
         save(f"data/{prefix}{stem}-{STAMP}.json", payload)
         save(f"data/{prefix}{stem}.json", payload)
     counts = Counter(g["comparison90d"]["status"] for g in games)
-    status = dict(top60=60,newRelease90d=counts["new"],surge90d=counts["surge"],normal90d=counts["normal"],displayedRegular90d=counts["normal"],pending90d=0,baselineAvailable=True,baselineDate=BASELINE,unchangedRanks=sum(v==0 for v in moved.values()))
+    status = dict(top60=60,newRelease90d=counts["new"],surge90d=counts["surge"],normal90d=counts["normal"],displayedRegular90d=counts["normal"]+counts["pending"],pending90d=counts["pending"],baselineAvailable=baseline_available,baselineDate=BASELINE,unchangedRanks=sum(v==0 for v in moved.values()))
     anchors = "榜单锚点：" + " · ".join(f"#{i} {games[i-1]['gameName']}" for i in (1,25,60))
     return snapshot, status, dict(anchors=anchors,products=cards), icons
 
@@ -283,7 +289,13 @@ def main():
         f"直接请求 Google Play 美国区 GAME_STRATEGY / topgrossing TOP60。北京时间抓取 {gh['capturedAt']}；AppBrain 仅作审计（源标注 {audit['sourceLastUpdated']}，重合{audit['overlapCount']}款、同位{audit['sameRankCount']}款、最大位差{audit['maxAbsRankDifference']}位）。",
         f"Apple 美国区 iPhone Games > Strategy 官方畅销 RSS：updated={ih['updated']}（北京时间 {apple_bj.isoformat()}），数据源已更新；上架时间使用美国区 Apple Lookup。",
     ))
-    notes = iter(f"<strong>状态窗口：</strong>{BASELINE} → {DATE}。两店精确同口径基准可用；新品{s['newRelease90d']}款、飙升{s['surge90d']}款。" for s in (gs,ins))
+    notes = iter(
+        f"<strong>状态窗口：</strong>{BASELINE} → {DATE}。" + (
+            f"本店精确同口径基准可用；新品{s['newRelease90d']}款、飙升{s['surge90d']}款。"
+            if s["baselineAvailable"] else
+            f"本店缺少精确基准；新品{s['newRelease90d']}款，旧作不判定飙升，页面按常规显示。"
+        ) for s in (gs,ins)
+    )
     app = Path("app-20260819d.js")
     previous_date = datetime.strptime(PREV,"%Y%m%d").date().isoformat()
     js = app.read_text().replace(PREV,STAMP).replace(previous_date,DATE)

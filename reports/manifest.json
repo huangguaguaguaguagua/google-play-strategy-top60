@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "timezone": "Asia/Shanghai",
   "reports": [
+    {
+      "date": "2027-01-01",
+      "title": "2027-01-01 美国区策略手游双端市场日报",
+      "summary": "较12月31日，Android 1进1出、27款同位；iOS 7进7出、9款同位。Whiteout Survival升至iOS第1，Kingshot保持Android第1；Dragonfire与Conquest表现跨端反向。两店均缺2026-10-03精确基准；Android及iOS均有1款按本店上架日期确认的近90天新品，各59款旧作待判定飙升、页面按常规展示。",
+      "markdown": "reports/2027-01-01.md",
+      "json": "data/market-brief-20270101.json"
+    },
     {
       "date": "2026-12-31",
       "title": "2026-12-31 美国区策略手游双端市场日报",
